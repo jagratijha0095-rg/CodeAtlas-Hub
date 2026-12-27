@@ -6853,3 +6853,15 @@ html[data-theme] #page-english .note-doc-card:hover,
   pointer-events: none !important;
   opacity: 0.9 !important;
 }
+/* Background animation band */
+html[data-theme] body canvas#bgParticles,
+html[data-theme] body .bg-wave-svg,
+html[data-theme] body .bg-aurora,
+html[data-theme] body .bg-glow {
+  display: none !important;
+}
+
+html[data-theme] body::before,
+html[data-theme] body::after {
+  animation: none !important;
+}
