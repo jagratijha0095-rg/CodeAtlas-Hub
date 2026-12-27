@@ -1,5 +1,5 @@
 @echo off
-title Jagravex App
+title CodeAtlas_Hub App
 set "APP_FILE=%~dp0index.html"
 set "APP_URL=file:///%APP_FILE:\=/%"
 
