@@ -40,7 +40,9 @@ html[data-theme="light"] {
   --shadow-sm: 0 6px 18px rgba(15, 23, 42, 0.06);
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -161,18 +163,33 @@ html[data-theme="light"] body {
 }
 
 @keyframes orbFloat1 {
-  from { transform: translate(0, 0) scale(1); }
-  to { transform: translate(65px, 45px) scale(1.12); }
+  from {
+    transform: translate(0, 0) scale(1);
+  }
+
+  to {
+    transform: translate(65px, 45px) scale(1.12);
+  }
 }
 
 @keyframes orbFloat2 {
-  from { transform: translate(0, 0) scale(1); }
-  to { transform: translate(-55px, 60px) scale(1.08); }
+  from {
+    transform: translate(0, 0) scale(1);
+  }
+
+  to {
+    transform: translate(-55px, 60px) scale(1.08);
+  }
 }
 
 @keyframes orbFloat3 {
-  from { transform: translate(0, 0) scale(1); }
-  to { transform: translate(40px, -50px) scale(1.14); }
+  from {
+    transform: translate(0, 0) scale(1);
+  }
+
+  to {
+    transform: translate(40px, -50px) scale(1.14);
+  }
 }
 
 /* Confetti Layer */
@@ -199,6 +216,7 @@ html[data-theme="light"] body {
     transform: translate3d(0, 0, 0) rotate(0deg);
     opacity: 1;
   }
+
   100% {
     transform: translate3d(var(--dx, 0px), 105vh, 0) rotate(var(--rot, 720deg));
     opacity: 0;
@@ -395,9 +413,17 @@ html[data-theme="light"] .bg-glow {
 }
 
 @keyframes gradientShift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
 }
 
 .brand-mark {
@@ -413,8 +439,15 @@ html[data-theme="light"] .bg-glow {
 }
 
 @keyframes badgeGlow {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.22); }
-  50% { box-shadow: 0 0 18px 2px rgba(59, 130, 246, 0.35); }
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.22);
+  }
+
+  50% {
+    box-shadow: 0 0 18px 2px rgba(59, 130, 246, 0.35);
+  }
 }
 
 .hero-copy,
@@ -424,15 +457,24 @@ html[data-theme="light"] .bg-glow {
   animation: cardFadeUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
-.hero-stats { animation-delay: 0.08s; }
-.learning-hub { animation-delay: 0.16s; }
-.level-guide { animation-delay: 0.24s; }
+.hero-stats {
+  animation-delay: 0.08s;
+}
+
+.learning-hub {
+  animation-delay: 0.16s;
+}
+
+.level-guide {
+  animation-delay: 0.24s;
+}
 
 @keyframes cardFadeUp {
   from {
     opacity: 0;
     transform: translateY(18px) scale(0.985);
   }
+
   to {
     opacity: 1;
     transform: translateY(0) scale(1);
@@ -769,9 +811,17 @@ html[data-theme="light"] .icon-sun {
   display: inline-block;
 }
 
-.prog-pill-complete .dot { background: #10b981; }
-.prog-pill-half .dot { background: #f59e0b; }
-.prog-pill-full .dot { background: #8b5cf6; }
+.prog-pill-complete .dot {
+  background: #10b981;
+}
+
+.prog-pill-half .dot {
+  background: #f59e0b;
+}
+
+.prog-pill-full .dot {
+  background: #8b5cf6;
+}
 
 /* Per-language 3 progress buttons */
 .prog-btn-group {
@@ -825,9 +875,17 @@ html[data-theme="light"] .icon-sun {
   color: #c4b5fd;
 }
 
-html[data-theme="light"] .prog-btn[data-prog-val="complete"].active { color: #047857; }
-html[data-theme="light"] .prog-btn[data-prog-val="half"].active { color: #b45309; }
-html[data-theme="light"] .prog-btn[data-prog-val="full"].active { color: #6d28d9; }
+html[data-theme="light"] .prog-btn[data-prog-val="complete"].active {
+  color: #047857;
+}
+
+html[data-theme="light"] .prog-btn[data-prog-val="half"].active {
+  color: #b45309;
+}
+
+html[data-theme="light"] .prog-btn[data-prog-val="full"].active {
+  color: #6d28d9;
+}
 
 .card-prog-row {
   display: flex;
@@ -990,10 +1048,21 @@ html[data-theme="light"] .prog-btn[data-prog-val="full"].active { color: #6d28d9
   background: var(--guide-accent, var(--accent));
 }
 
-.guide-important { --guide-accent: #8b5cf6; }
-.guide-easy { --guide-accent: #10b981; }
-.guide-medium { --guide-accent: #f59e0b; }
-.guide-hard { --guide-accent: #f43f5e; }
+.guide-important {
+  --guide-accent: #8b5cf6;
+}
+
+.guide-easy {
+  --guide-accent: #10b981;
+}
+
+.guide-medium {
+  --guide-accent: #f59e0b;
+}
+
+.guide-hard {
+  --guide-accent: #f43f5e;
+}
 
 .guide-card:hover {
   transform: translateY(-3px);
@@ -1079,10 +1148,21 @@ html[data-theme="light"] .prog-btn[data-prog-val="full"].active { color: #6d28d9
   color: #c4b5fd;
 }
 
-html[data-theme="light"] .lvl-easy { color: #047857; }
-html[data-theme="light"] .lvl-medium { color: #b45309; }
-html[data-theme="light"] .lvl-hard { color: #be123c; }
-html[data-theme="light"] .lvl-important { color: #6d28d9; }
+html[data-theme="light"] .lvl-easy {
+  color: #047857;
+}
+
+html[data-theme="light"] .lvl-medium {
+  color: #b45309;
+}
+
+html[data-theme="light"] .lvl-hard {
+  color: #be123c;
+}
+
+html[data-theme="light"] .lvl-important {
+  color: #6d28d9;
+}
 
 /* Card Entrance + Shimmer + Button Pop */
 .lang-card {
@@ -1120,8 +1200,13 @@ html[data-theme="light"] .lvl-important { color: #6d28d9; }
 }
 
 @keyframes shimmer {
-  from { transform: translateX(-100%); }
-  to { transform: translateX(100%); }
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(100%);
+  }
 }
 
 .prog-btn:active {
@@ -1133,9 +1218,17 @@ html[data-theme="light"] .lvl-important { color: #6d28d9; }
 }
 
 @keyframes popBounce {
-  0% { transform: scale(0.9); }
-  60% { transform: scale(1.07); }
-  100% { transform: scale(1); }
+  0% {
+    transform: scale(0.9);
+  }
+
+  60% {
+    transform: scale(1.07);
+  }
+
+  100% {
+    transform: scale(1);
+  }
 }
 
 .focus-card.is-focus-active {
@@ -1143,8 +1236,15 @@ html[data-theme="light"] .lvl-important { color: #6d28d9; }
 }
 
 @keyframes focusPulse {
-  0%, 100% { box-shadow: 0 6px 22px rgba(236, 72, 153, 0.14); }
-  50% { box-shadow: 0 10px 30px rgba(236, 72, 153, 0.32); }
+
+  0%,
+  100% {
+    box-shadow: 0 6px 22px rgba(236, 72, 153, 0.14);
+  }
+
+  50% {
+    box-shadow: 0 10px 30px rgba(236, 72, 153, 0.32);
+  }
 }
 
 .wheel-wrap.spinning .wheel-pointer {
@@ -1152,8 +1252,13 @@ html[data-theme="light"] .lvl-important { color: #6d28d9; }
 }
 
 @keyframes pointerTick {
-  from { transform: translateX(-50%) rotate(-10deg); }
-  to { transform: translateX(-50%) rotate(10deg); }
+  from {
+    transform: translateX(-50%) rotate(-10deg);
+  }
+
+  to {
+    transform: translateX(-50%) rotate(10deg);
+  }
 }
 
 .toast {
@@ -1161,12 +1266,22 @@ html[data-theme="light"] .lvl-important { color: #6d28d9; }
 }
 
 @keyframes toastIn {
-  from { opacity: 0; transform: translateY(-10px) scale(0.96); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
@@ -1757,6 +1872,7 @@ html[data-theme="light"] .lvl-important { color: #6d28d9; }
     opacity: 0;
     transform: translateY(10px) scale(0.98);
   }
+
   to {
     opacity: 1;
     transform: translateY(0) scale(1);
@@ -1907,10 +2023,23 @@ pre.code-pre {
   color: #e2e8f0;
 }
 
-.tok-kw { color: #c084fc; font-weight: 500; }
-.tok-str { color: #6ee7b7; }
-.tok-num { color: #fbbf24; }
-.tok-cmt { color: #64748b; font-style: italic; }
+.tok-kw {
+  color: #c084fc;
+  font-weight: 500;
+}
+
+.tok-str {
+  color: #6ee7b7;
+}
+
+.tok-num {
+  color: #fbbf24;
+}
+
+.tok-cmt {
+  color: #64748b;
+  font-style: italic;
+}
 
 .modal-footer-nav {
   display: flex;
@@ -1941,7 +2070,8 @@ pre.code-pre {
   min-width: 600px;
 }
 
-.compare-table th, .compare-table td {
+.compare-table th,
+.compare-table td {
   padding: 0.75rem 0.9rem;
   border: 1px solid var(--border);
   text-align: left;
@@ -2018,33 +2148,42 @@ pre.code-pre {
   .level-guide {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
   .learning-hub {
     grid-template-columns: 1fr;
   }
+
   .focus-empty {
     flex-direction: column;
     align-items: flex-start;
   }
+
   .spin-stage {
     grid-template-columns: 1fr;
   }
+
   .wheel-wrap,
   #spinCanvas {
     width: 260px;
     height: 260px;
   }
+
   .hero-stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
   .detail-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
   .hide-sm {
     display: none;
   }
+
   .search-kbd {
     display: none;
   }
+
   .compare-dock {
     border-radius: 16px;
     flex-direction: column;
@@ -2052,6 +2191,7 @@ pre.code-pre {
     width: calc(100% - 1.5rem);
     padding: 0.75rem;
   }
+
   .compare-dock-actions {
     justify-content: flex-end;
   }
@@ -2063,14 +2203,17 @@ pre.code-pre {
     padding: 0.75rem 0;
     flex-wrap: wrap;
   }
+
   .search-wrap {
     order: 3;
     max-width: 100%;
     flex-basis: 100%;
   }
+
   .controls-bar {
     position: static;
   }
+
   .detail-grid {
     grid-template-columns: 1fr;
   }
@@ -2120,8 +2263,13 @@ html[data-theme="light"] .bg-grid-overlay {
 }
 
 @keyframes gridDrift {
-  from { background-position: 0 0; }
-  to { background-position: 44px 44px; }
+  from {
+    background-position: 0 0;
+  }
+
+  to {
+    background-position: 44px 44px;
+  }
 }
 
 /* Primary 4-Page Navigation Tabs */
@@ -2134,7 +2282,9 @@ html[data-theme="light"] .bg-grid-overlay {
   scrollbar-width: none;
 }
 
-.main-nav::-webkit-scrollbar { display: none; }
+.main-nav::-webkit-scrollbar {
+  display: none;
+}
 
 .nav-tab {
   appearance: none;
@@ -2182,8 +2332,13 @@ html[data-theme="light"] .bg-grid-overlay {
 }
 
 @keyframes slowRotate {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .page-view {
@@ -2191,8 +2346,15 @@ html[data-theme="light"] .bg-grid-overlay {
 }
 
 @keyframes pageEnter {
-  from { opacity: 0; transform: translateY(14px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* Home Page */
@@ -2283,12 +2445,24 @@ html[data-theme="light"] .bg-grid-overlay {
   animation: iconFloat 3.4s ease-in-out infinite;
 }
 
-.snapshot-card:nth-child(2) .snap-icon { animation-delay: 0.6s; }
-.snapshot-card:nth-child(3) .snap-icon { animation-delay: 1.2s; }
+.snapshot-card:nth-child(2) .snap-icon {
+  animation-delay: 0.6s;
+}
+
+.snapshot-card:nth-child(3) .snap-icon {
+  animation-delay: 1.2s;
+}
 
 @keyframes iconFloat {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-5px); }
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
 }
 
 .snap-label {
@@ -2576,10 +2750,23 @@ html[data-theme="light"] .lvl-future {
 }
 
 @keyframes shakeX {
-  0%, 100% { transform: translateX(0); }
-  25% { transform: translateX(-6px); }
-  50% { transform: translateX(6px); }
-  75% { transform: translateX(-4px); }
+
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  25% {
+    transform: translateX(-6px);
+  }
+
+  50% {
+    transform: translateX(6px);
+  }
+
+  75% {
+    transform: translateX(-4px);
+  }
 }
 
 .apt-help-bar {
@@ -2692,8 +2879,13 @@ html[data-theme="light"] .lvl-future {
   transform: translateY(-4px);
 }
 
-.posture-card.is-do { border-top: 3px solid #10b981; }
-.posture-card.is-avoid { border-top: 3px solid #f43f5e; }
+.posture-card.is-do {
+  border-top: 3px solid #10b981;
+}
+
+.posture-card.is-avoid {
+  border-top: 3px solid #f43f5e;
+}
 
 .posture-top {
   display: flex;
@@ -2801,8 +2993,13 @@ html[data-theme="light"] .lvl-future {
 
 /* Responsive overrides for 4-page layout */
 @media (max-width: 960px) {
-  .roadmap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .posture-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .roadmap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .posture-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 780px) {
@@ -2811,11 +3008,13 @@ html[data-theme="light"] .lvl-future {
     height: auto;
     padding: 0.65rem 0;
   }
+
   .main-nav {
     order: 3;
     flex-basis: 100%;
     justify-content: flex-start;
   }
+
   .snapshot-grid,
   .eng-grid,
   .checklist-grid,
@@ -2824,6 +3023,7 @@ html[data-theme="light"] .lvl-future {
   .posture-grid {
     grid-template-columns: 1fr;
   }
+
   .hero-search-row {
     flex-direction: column;
     align-items: stretch;
@@ -2831,7 +3031,9 @@ html[data-theme="light"] .lvl-future {
 }
 
 @media (max-width: 520px) {
-  .roadmap-grid { grid-template-columns: 1fr; }
+  .roadmap-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ==================== STUDY CALENDAR (DEC 2026 – DEC 2027) & SPOTLIGHTS ==================== */
@@ -3019,9 +3221,17 @@ html[data-theme="light"] .lvl-future {
   display: inline-block;
 }
 
-.dot-coding { background: #3b82f6; }
-.dot-aptitude { background: #10b981; }
-.dot-english { background: #a855f7; }
+.dot-coding {
+  background: #3b82f6;
+}
+
+.dot-aptitude {
+  background: #10b981;
+}
+
+.dot-english {
+  background: #a855f7;
+}
 
 .cal-weekdays {
   display: grid;
@@ -3219,9 +3429,11 @@ html[data-theme="light"] .bg-aurora {
   0% {
     transform: translate3d(-2%, -1%, 0) rotate(0deg) scale(1);
   }
+
   50% {
     transform: translate3d(2%, 3%, 0) rotate(5deg) scale(1.08);
   }
+
   100% {
     transform: translate3d(-3%, 2%, 0) rotate(-4deg) scale(1.04);
   }
@@ -3273,8 +3485,15 @@ html[data-theme="light"] .bg-aurora {
 }
 
 @keyframes fabFloat {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-5px); }
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
 }
 
 /* Pagination Bar */
@@ -3414,7 +3633,10 @@ html[data-theme="light"] .vvi-banner strong {
 }
 
 @media (max-width: 600px) {
-  .next-page-label { display: none; }
+  .next-page-label {
+    display: none;
+  }
+
   .next-page-fab {
     padding: 0;
     width: 50px;
@@ -3855,6 +4077,7 @@ html[data-theme="light"] .vvi-banner strong {
   .notes-grid {
     grid-template-columns: 1fr;
   }
+
   .apt-timer-widget {
     right: 14px;
     bottom: 76px;
@@ -3977,6 +4200,7 @@ textarea {
     bottom: calc(20px + env(safe-area-inset-bottom));
     right: calc(20px + env(safe-area-inset-right));
   }
+
   .footer {
     padding-bottom: calc(4.8rem + env(safe-area-inset-bottom));
   }
@@ -3986,10 +4210,12 @@ textarea {
   .container {
     width: calc(100% - 1.2rem);
   }
+
   .feedback-card,
   .modal-card {
     padding: 1.1rem;
   }
+
   .cards-grid {
     grid-template-columns: 1fr;
   }
@@ -4133,6 +4359,7 @@ textarea {
   .white-sheet-frame {
     padding: 1.25rem;
   }
+
   .sheet-body {
     grid-template-columns: 1fr;
   }
@@ -4185,4 +4412,2444 @@ textarea {
 
 .auth-error[hidden] {
   display: none;
+}
+
+/* ==================== MODERN BENTO GLASS UI REDESIGN (V13) ==================== */
+
+:root {
+  --ui-radius-lg: 20px;
+  --ui-radius-md: 14px;
+  --ui-glass-bg: rgba(14, 20, 34, 0.68);
+  --ui-glass-bg-hover: rgba(21, 30, 49, 0.82);
+  --ui-glass-border: rgba(148, 163, 184, 0.16);
+  --ui-glass-border-hover: rgba(96, 165, 250, 0.48);
+  --ui-accent-grad: linear-gradient(135deg, #38bdf8 0%, #6366f1 55%, #a855f7 100%);
+  --ui-shadow-card: 0 12px 34px -8px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --ui-shadow-hover: 0 20px 44px -10px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(96, 165, 250, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* Refined sleek scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(6, 9, 19, 0.85);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 999px;
+  border: 2px solid rgba(6, 9, 19, 0.85);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(96, 165, 250, 0.55);
+}
+
+/* Modern floating glass header */
+.topbar {
+  background: rgba(7, 11, 22, 0.72) !important;
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.brand-mark {
+  background: var(--ui-accent-grad) !important;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(99, 102, 241, 0.42);
+}
+
+/* Frosted pill tray around primary nav tabs */
+.main-nav {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 999px;
+  padding: 4px;
+  gap: 0.2rem;
+}
+
+.nav-tab {
+  height: 34px;
+  padding: 0 0.8rem;
+  font-size: 0.8rem;
+  letter-spacing: -0.01em;
+}
+
+.nav-tab.active {
+  background: var(--ui-accent-grad) !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.42);
+}
+
+/* Unified Bento Glass cards across all 5 pages */
+#page-home .stat-card,
+#page-home .snapshot-card,
+#page-home .roadmap-step,
+#page-home .future-card,
+#page-home .pattern-card,
+#page-languages .stat-card,
+#page-languages .lang-card,
+#page-languages .focus-card,
+#page-languages .progress-panel,
+#page-languages .guide-card,
+#page-languages .mini-cal-widget,
+#page-languages .dist-section,
+#page-aptitude .stat-card,
+#page-aptitude .apt-card,
+#page-aptitude .guide-card,
+#page-aptitude .mini-cal-widget,
+#page-english .eng-card,
+#page-english .posture-card,
+#page-english .note-doc-card,
+#page-english .check-item,
+#page-english .mini-cal-widget,
+#page-projects .feedback-card {
+  background: var(--ui-glass-bg) !important;
+  border: 1px solid var(--ui-glass-border) !important;
+  border-radius: var(--ui-radius-lg) !important;
+  box-shadow: var(--ui-shadow-card) !important;
+  backdrop-filter: blur(18px) saturate(135%);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s ease, box-shadow 0.22s ease, background 0.22s ease !important;
+}
+
+#page-languages .lang-card:hover,
+#page-home .snapshot-card:hover,
+#page-home .roadmap-step:hover,
+#page-home .future-card:hover,
+#page-home .pattern-card:hover,
+#page-aptitude .apt-card:hover,
+#page-english .eng-card:hover,
+#page-english .posture-card:hover,
+#page-english .note-doc-card:hover,
+.guide-card:hover {
+  background: var(--ui-glass-bg-hover) !important;
+  border-color: var(--ui-glass-border-hover) !important;
+  box-shadow: var(--ui-shadow-hover) !important;
+  transform: translateY(-4px) !important;
+}
+
+/* Crisp upgraded primary buttons & pills */
+.btn-primary {
+  background: var(--ui-accent-grad) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  color: #fff !important;
+  box-shadow: 0 8px 22px rgba(99, 102, 241, 0.34);
+}
+
+.btn-primary:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(56, 189, 248, 0.36);
+}
+
+.btn-ghost {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(148, 163, 184, 0.2);
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(148, 163, 184, 0.36);
+}
+
+.pill.active {
+  background: var(--ui-accent-grad) !important;
+  color: #fff !important;
+  border-color: transparent !important;
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.36);
+}
+
+/* Airier typography & hero polish */
+.hero h1,
+.home-title {
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+}
+
+.stat-value {
+  background: linear-gradient(180deg, #f8fafc 0%, #cbd5e1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-badge,
+.focus-badge {
+  background: rgba(56, 189, 248, 0.12);
+  border-color: rgba(56, 189, 248, 0.34);
+  color: #7dd3fc;
+}
+
+/* Upgraded Modal Glass */
+.modal-card {
+  background: rgba(11, 16, 29, 0.94) !important;
+  border: 1px solid rgba(148, 163, 184, 0.24) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+  backdrop-filter: blur(24px);
+}
+
+/* Refined White Paper Handbook Sheet */
+.white-sheet-frame {
+  background: #fcfdff !important;
+  border: 1px solid #cbd5e1 !important;
+  outline: 8px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 28px 72px rgba(0, 0, 0, 0.65) !important;
+}
+
+.sheet-item {
+  border-radius: 12px !important;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.sheet-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.1);
+}
+
+/* Floating Aptitude Timer & Next FAB polish */
+.apt-timer-widget {
+  background: rgba(11, 16, 29, 0.92) !important;
+  border: 1px solid rgba(96, 165, 250, 0.34) !important;
+  border-radius: 18px !important;
+}
+
+.next-page-fab {
+  background: var(--ui-accent-grad) !important;
+  box-shadow: 0 12px 30px rgba(99, 102, 241, 0.45) !important;
+}
+
+@media (max-width: 780px) {
+  .main-nav {
+    border-radius: 14px;
+    padding: 5px;
+  }
+}
+
+/* ==================== PROFESSIONAL MINIMAL UI — ZERO ANIMATIONS (V14) ==================== */
+
+/* Stop all keyframe animations across the entire app for a crisp, fast, executive feel */
+*,
+*::before,
+*::after {
+  animation: none !important;
+}
+
+.bg-particles,
+.bg-aurora,
+.bg-glow,
+.bg-grid-overlay,
+.confetti-layer {
+  display: none !important;
+}
+
+body {
+  background: #0f1117 !important;
+  color: #e6e9ef !important;
+}
+
+html[data-theme="light"] body {
+  background: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+/* Remove flashy rainbow gradient text */
+.grad-text,
+.grad-text-2,
+.grad-text-3,
+.stat-value {
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  background-clip: initial !important;
+  color: #f3f4f6 !important;
+}
+
+html[data-theme="light"] .stat-value {
+  color: #0f172a !important;
+}
+
+/* Clean corporate header */
+.topbar {
+  background: #0f1117 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-bottom: 1px solid #252b38 !important;
+}
+
+.brand-mark {
+  background: #2563eb !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+.main-nav {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  gap: 0.25rem !important;
+}
+
+.nav-tab {
+  border-radius: 8px !important;
+  color: #9ca3af !important;
+  height: 36px !important;
+  padding: 0 0.85rem !important;
+  font-weight: 500 !important;
+  border: 1px solid transparent !important;
+  box-shadow: none !important;
+}
+
+.nav-tab:hover {
+  background: #1a1f2b !important;
+  color: #f3f4f6 !important;
+  transform: none !important;
+}
+
+.nav-tab.active {
+  background: #1e293b !important;
+  color: #ffffff !important;
+  border-color: #334155 !important;
+  box-shadow: none !important;
+  font-weight: 600 !important;
+}
+
+/* Flat, sharp, high-contrast executive cards */
+#page-home .stat-card,
+#page-home .snapshot-card,
+#page-home .roadmap-step,
+#page-home .future-card,
+#page-home .pattern-card,
+#page-languages .stat-card,
+#page-languages .lang-card,
+#page-languages .focus-card,
+#page-languages .progress-panel,
+#page-languages .guide-card,
+#page-languages .mini-cal-widget,
+#page-languages .dist-section,
+#page-aptitude .stat-card,
+#page-aptitude .apt-card,
+#page-aptitude .guide-card,
+#page-aptitude .mini-cal-widget,
+#page-english .eng-card,
+#page-english .posture-card,
+#page-english .note-doc-card,
+#page-english .check-item,
+#page-english .mini-cal-widget,
+#page-projects .feedback-card {
+  background: #151922 !important;
+  border: 1px solid #252b38 !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  transition: border-color 0.15s ease, background 0.15s ease !important;
+}
+
+#page-languages .lang-card:hover,
+#page-home .snapshot-card:hover,
+#page-home .roadmap-step:hover,
+#page-home .future-card:hover,
+#page-home .pattern-card:hover,
+#page-aptitude .apt-card:hover,
+#page-english .eng-card:hover,
+#page-english .posture-card:hover,
+#page-english .note-doc-card:hover,
+.guide-card:hover {
+  background: #1b212e !important;
+  border-color: #3b465c !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+/* Crisp flat buttons */
+.btn {
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.btn-primary,
+.btn-spin {
+  background: #2563eb !important;
+  border: 1px solid #2563eb !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.btn-primary:hover,
+.btn-spin:hover {
+  background: #1d4ed8 !important;
+  border-color: #1d4ed8 !important;
+  filter: none !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.btn-ghost {
+  background: transparent !important;
+  border: 1px solid #2d3546 !important;
+  color: #d1d5db !important;
+}
+
+.btn-ghost:hover {
+  background: #1b212e !important;
+  border-color: #475569 !important;
+}
+
+.btn-outline {
+  background: rgba(37, 99, 235, 0.1) !important;
+  border: 1px solid rgba(59, 130, 246, 0.35) !important;
+  color: #60a5fa !important;
+}
+
+.pill {
+  border-radius: 6px !important;
+}
+
+.pill.active {
+  background: #2563eb !important;
+  border-color: #2563eb !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.hero-badge,
+.focus-badge {
+  background: #1e293b !important;
+  border: 1px solid #334155 !important;
+  color: #93c5fd !important;
+  border-radius: 6px !important;
+}
+
+/* Clean flat modals & floating controls */
+.modal-card {
+  background: #151922 !important;
+  border: 1px solid #2f3748 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55) !important;
+  backdrop-filter: none !important;
+}
+
+.apt-timer-widget {
+  background: #151922 !important;
+  border: 1px solid #2f3748 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45) !important;
+  backdrop-filter: none !important;
+}
+
+.next-page-fab {
+  background: #2563eb !important;
+  border: 1px solid #3b82f6 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35) !important;
+}
+
+.next-page-fab:hover {
+  background: #1d4ed8 !important;
+  transform: none !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45) !important;
+}
+
+.white-sheet-frame {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  outline: none !important;
+  border-radius: 8px !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35) !important;
+}
+
+.sheet-item:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* ==================== CORPORATE GRADIENT UI — ZERO ANIMATIONS (V15) ==================== */
+
+body {
+  background:
+    radial-gradient(ellipse 75% 55% at 15% 12%, rgba(37, 99, 235, 0.28), transparent 60%),
+    radial-gradient(ellipse 65% 50% at 88% 16%, rgba(99, 102, 241, 0.24), transparent 58%),
+    radial-gradient(ellipse 60% 50% at 75% 88%, rgba(8, 145, 178, 0.20), transparent 60%),
+    linear-gradient(145deg, #0b1120 0%, #101b36 45%, #16183a 75%, #0d1a30 100%) !important;
+  background-attachment: fixed !important;
+  color: #f1f5f9 !important;
+}
+
+/* Crisp frosted corporate header */
+.topbar {
+  background: rgba(11, 17, 32, 0.82) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  border-bottom: 1px solid rgba(96, 165, 250, 0.18) !important;
+}
+
+/* Brand mark, primary buttons & active states in sleek corporate gradient */
+.brand-mark,
+.btn-primary,
+.btn-spin,
+.nav-tab.active,
+.pill.active,
+.next-page-fab {
+  background: linear-gradient(135deg, #2563eb 0%, #4f46e5 55%, #0891b2 100%) !important;
+  border-color: rgba(147, 197, 253, 0.3) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.28) !important;
+}
+
+.btn-primary:hover,
+.btn-spin:hover,
+.next-page-fab:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #4338ca 55%, #0e7490 100%) !important;
+  box-shadow: 0 6px 18px rgba(79, 70, 229, 0.38) !important;
+}
+
+/* Crisp gradient accents on hero highlight & key stats */
+.grad-text {
+  background: linear-gradient(90deg, #60a5fa, #818cf8) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+
+.grad-text-2 {
+  background: linear-gradient(90deg, #38bdf8, #34d399) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+
+.grad-text-3 {
+  background: linear-gradient(90deg, #818cf8, #c084fc) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+
+.stat-value {
+  background: linear-gradient(135deg, #f8fafc 20%, #93c5fd 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+
+/* Polished corporate glass cards (static, zero jitter) */
+#page-home .stat-card,
+#page-home .snapshot-card,
+#page-home .roadmap-step,
+#page-home .future-card,
+#page-home .pattern-card,
+#page-languages .stat-card,
+#page-languages .lang-card,
+#page-languages .focus-card,
+#page-languages .progress-panel,
+#page-languages .guide-card,
+#page-languages .mini-cal-widget,
+#page-languages .dist-section,
+#page-aptitude .stat-card,
+#page-aptitude .apt-card,
+#page-aptitude .guide-card,
+#page-aptitude .mini-cal-widget,
+#page-english .eng-card,
+#page-english .posture-card,
+#page-english .note-doc-card,
+#page-english .check-item,
+#page-english .mini-cal-widget,
+#page-projects .feedback-card {
+  background: linear-gradient(160deg, rgba(20, 30, 54, 0.84) 0%, rgba(13, 20, 38, 0.90) 100%) !important;
+  border: 1px solid rgba(96, 165, 250, 0.18) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+#page-languages .lang-card:hover,
+#page-home .snapshot-card:hover,
+#page-home .roadmap-step:hover,
+#page-home .future-card:hover,
+#page-home .pattern-card:hover,
+#page-aptitude .apt-card:hover,
+#page-english .eng-card:hover,
+#page-english .posture-card:hover,
+#page-english .note-doc-card:hover,
+.guide-card:hover {
+  background: linear-gradient(160deg, rgba(27, 41, 72, 0.92) 0%, rgba(17, 27, 50, 0.95) 100%) !important;
+  border-color: rgba(96, 165, 250, 0.44) !important;
+}
+
+.hero-badge,
+.focus-badge {
+  background: rgba(37, 99, 235, 0.18) !important;
+  border: 1px solid rgba(96, 165, 250, 0.35) !important;
+  color: #93c5fd !important;
+}
+
+.modal-card {
+  background: linear-gradient(160deg, #131e38 0%, #0d1528 100%) !important;
+  border: 1px solid rgba(96, 165, 250, 0.28) !important;
+  border-radius: 14px !important;
+}
+
+.apt-timer-widget {
+  background: linear-gradient(160deg, #131e38 0%, #0d1528 100%) !important;
+  border: 1px solid rgba(96, 165, 250, 0.3) !important;
+}
+
+.overall-bar-fill,
+.card-prog-fill {
+  background: linear-gradient(90deg, #2563eb, #4f46e5, #06b6d4) !important;
+}
+
+/* ==================== V16: PREMIUM DARK STUDIO LIGHTING + SUBTLE DOMAIN TRANSITION ==================== */
+
+body {
+  background:
+    radial-gradient(ellipse 68% 46% at 50% -10%, rgba(59, 130, 246, 0.22), transparent 62%),
+    radial-gradient(ellipse 48% 44% at 92% 24%, rgba(99, 102, 241, 0.16), transparent 60%),
+    radial-gradient(ellipse 52% 40% at 8% 82%, rgba(20, 184, 166, 0.12), transparent 62%),
+    linear-gradient(180deg, #070a12 0%, #0b1020 52%, #070b14 100%) !important;
+  background-attachment: fixed !important;
+  color: #edf2f9 !important;
+}
+
+/* Subtle static domain watermarks around outer edges (developer/learning identity) */
+.domain-marks {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+  user-select: none;
+}
+
+.domain-marks .dm {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: rgba(148, 185, 255, 0.045);
+  letter-spacing: -0.02em;
+}
+
+.dm-1 {
+  top: 14%;
+  left: 3%;
+  font-size: clamp(2.5rem, 5vw, 4.4rem);
+  transform: rotate(-8deg);
+}
+
+.dm-2 {
+  top: 22%;
+  right: 4%;
+  font-size: clamp(2.2rem, 4.5vw, 3.9rem);
+  transform: rotate(7deg);
+}
+
+.dm-3 {
+  top: 52%;
+  left: 2%;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  transform: rotate(-5deg);
+}
+
+.dm-4 {
+  top: 64%;
+  right: 3%;
+  font-size: clamp(2.1rem, 4.2vw, 3.4rem);
+  transform: rotate(6deg);
+}
+
+.dm-5 {
+  bottom: 10%;
+  left: 10%;
+  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  transform: rotate(-4deg);
+}
+
+.dm-6 {
+  bottom: 14%;
+  right: 14%;
+  font-size: clamp(2.4rem, 4.8vw, 4.2rem);
+  transform: rotate(8deg);
+}
+
+html[data-theme="light"] .domain-marks .dm {
+  color: rgba(30, 58, 138, 0.04);
+}
+
+/* Gentle, purposeful page fade transition ONLY (no over-animations) */
+@keyframes pageSoftFade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-view:not([hidden]) {
+  animation: pageSoftFade 0.24s cubic-bezier(0.22, 1, 0.36, 1) both !important;
+}
+
+/* Refined homepage spacing & clear visual hierarchy */
+.home-hero {
+  padding: 4rem 0 2.5rem !important;
+}
+
+.home-title {
+  letter-spacing: -0.035em !important;
+  font-weight: 800 !important;
+}
+
+.home-hero .hero-sub {
+  color: #a6b4cb !important;
+  font-size: 1.03rem !important;
+  line-height: 1.65 !important;
+  max-width: 64ch !important;
+}
+
+/* Premium subtle depth on cards with calm hover transition */
+#page-home .stat-card,
+#page-home .snapshot-card,
+#page-home .roadmap-step,
+#page-home .future-card,
+#page-home .pattern-card,
+#page-languages .stat-card,
+#page-languages .lang-card,
+#page-languages .focus-card,
+#page-languages .progress-panel,
+#page-languages .guide-card,
+#page-languages .mini-cal-widget,
+#page-languages .dist-section,
+#page-aptitude .stat-card,
+#page-aptitude .apt-card,
+#page-aptitude .guide-card,
+#page-aptitude .mini-cal-widget,
+#page-english .eng-card,
+#page-english .posture-card,
+#page-english .note-doc-card,
+#page-english .check-item,
+#page-english .mini-cal-widget,
+#page-projects .feedback-card {
+  background: linear-gradient(165deg, rgba(20, 29, 49, 0.80) 0%, rgba(11, 16, 29, 0.90) 100%) !important;
+  border: 1px solid rgba(148, 179, 232, 0.14) !important;
+  box-shadow: 0 10px 28px -8px rgba(0, 0, 0, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+#page-languages .lang-card:hover,
+#page-home .snapshot-card:hover,
+#page-home .roadmap-step:hover,
+#page-home .future-card:hover,
+#page-home .pattern-card:hover,
+#page-aptitude .apt-card:hover,
+#page-english .eng-card:hover,
+#page-english .posture-card:hover,
+#page-english .note-doc-card:hover,
+.guide-card:hover {
+  border-color: rgba(96, 165, 250, 0.38) !important;
+  box-shadow: 0 14px 34px -8px rgba(0, 0, 0, 0.62), 0 0 0 1px rgba(96, 165, 250, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+  transform: translateY(-2px) !important;
+}
+
+/* ==================== V17: COMPARE DOCK CLOSE BUTTON + SUBTLE CODING DRIFT ==================== */
+.dock-close-btn {
+  appearance: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: rgba(255, 255, 255, 0.06);
+  color: #cbd5e1;
+  font-size: 1.15rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.dock-close-btn:hover {
+  background: rgba(244, 63, 94, 0.22);
+  border-color: rgba(244, 63, 94, 0.5);
+  color: #fda4af;
+}
+
+/* Ultra-subtle, non-distractive coding drift on edge watermarks */
+@keyframes softCodeDrift {
+
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--dm-rot, 0deg));
+    opacity: 0.045;
+  }
+
+  50% {
+    transform: translateY(-14px) rotate(var(--dm-rot, 0deg));
+    opacity: 0.075;
+  }
+}
+
+.domain-marks .dm-1 {
+  --dm-rot: -8deg;
+  animation: softCodeDrift 14s ease-in-out infinite !important;
+}
+
+.domain-marks .dm-2 {
+  --dm-rot: 7deg;
+  animation: softCodeDrift 17s ease-in-out 2s infinite !important;
+}
+
+.domain-marks .dm-3 {
+  --dm-rot: -5deg;
+  animation: softCodeDrift 19s ease-in-out 4s infinite !important;
+}
+
+.domain-marks .dm-4 {
+  --dm-rot: 6deg;
+  animation: softCodeDrift 16s ease-in-out 1s infinite !important;
+}
+
+.domain-marks .dm-5 {
+  --dm-rot: -4deg;
+  animation: softCodeDrift 18s ease-in-out 3s infinite !important;
+}
+
+.domain-marks .dm-6 {
+  --dm-rot: 8deg;
+  animation: softCodeDrift 20s ease-in-out 5s infinite !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .domain-marks .dm {
+    animation: none !important;
+  }
+}
+
+/* ==================== V18: SUBTLE MULTI-LANGUAGE CODE BACKGROUND TRANSITION ==================== */
+.bg-code-stage {
+  position: fixed;
+  right: 4vw;
+  bottom: 12vh;
+  max-width: 440px;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.14;
+  font-family: var(--font-mono);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  user-select: none;
+}
+
+.bg-code-stage.fade-out {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.bg-code-lang {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #60a5fa;
+  margin-bottom: 0.35rem;
+}
+
+.bg-code-text {
+  margin: 0;
+  font-size: clamp(0.76rem, 1.25vw, 0.92rem);
+  line-height: 1.65;
+  color: #cbd5e1;
+  white-space: pre;
+}
+
+@media (max-width: 780px) {
+  .bg-code-stage {
+    right: 14px;
+    bottom: 84px;
+    max-width: 280px;
+    opacity: 0.08;
+  }
+}
+
+/* ==================== V19: EXECUTIVE SLATE-BLUE GRADIENT + PURE BLACK SECTION BOXES ==================== */
+
+body {
+  background:
+    radial-gradient(ellipse 70% 50% at 15% 15%, rgba(14, 116, 144, 0.34), transparent 60%),
+    radial-gradient(ellipse 65% 50% at 85% 18%, rgba(30, 64, 175, 0.28), transparent 60%),
+    linear-gradient(155deg, #0b1927 0%, #10253a 48%, #0a1c2e 100%) !important;
+  background-attachment: fixed !important;
+  color: #f8fafc !important;
+}
+
+.topbar {
+  background: rgba(5, 5, 7, 0.94) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14) !important;
+}
+
+/* Make the live coding transition clearly noticeable yet tasteful */
+.bg-code-stage {
+  opacity: 0.22 !important;
+}
+
+.bg-code-lang {
+  color: #38bdf8 !important;
+}
+
+.bg-code-text {
+  color: #e2e8f0 !important;
+}
+
+/* Pure Black Boxes across ALL 5 sections */
+#page-home .stat-card,
+#page-home .snapshot-card,
+#page-home .roadmap-step,
+#page-home .future-card,
+#page-home .pattern-card,
+#page-languages .stat-card,
+#page-languages .lang-card,
+#page-languages .focus-card,
+#page-languages .progress-panel,
+#page-languages .guide-card,
+#page-languages .mini-cal-widget,
+#page-languages .dist-section,
+#page-aptitude .stat-card,
+#page-aptitude .apt-card,
+#page-aptitude .guide-card,
+#page-aptitude .mini-cal-widget,
+#page-english .eng-card,
+#page-english .posture-card,
+#page-english .note-doc-card,
+#page-english .check-item,
+#page-english .mini-cal-widget,
+#page-projects .feedback-card {
+  background: #050507 !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+#page-languages .lang-card:hover,
+#page-home .snapshot-card:hover,
+#page-home .roadmap-step:hover,
+#page-home .future-card:hover,
+#page-home .pattern-card:hover,
+#page-aptitude .apt-card:hover,
+#page-english .eng-card:hover,
+#page-english .posture-card:hover,
+#page-english .note-doc-card:hover,
+.guide-card:hover {
+  background: #0b0c10 !important;
+  border-color: rgba(56, 189, 248, 0.5) !important;
+}
+
+.modal-card,
+.apt-timer-widget {
+  background: #050507 !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+}
+
+.footer {
+  background: #050507 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+/* ==================== V20: MIDNIGHT VIOLET-INDIGO THEME + RIGHT-SIDE TILTED CODE WINDOW ==================== */
+
+body {
+  background:
+    radial-gradient(ellipse 65% 48% at 14% 10%, rgba(124, 58, 237, 0.24), transparent 62%),
+    radial-gradient(ellipse 60% 52% at 86% 62%, rgba(109, 40, 217, 0.30), transparent 62%),
+    radial-gradient(ellipse 75% 28% at 50% 104%, rgba(139, 92, 246, 0.24), transparent 65%),
+    linear-gradient(155deg, #090711 0%, #100c1e 48%, #150e2b 78%, #0a0812 100%) !important;
+  background-attachment: fixed !important;
+  color: #f4f1fc !important;
+}
+
+.topbar {
+  background: rgba(9, 7, 17, 0.86) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border-bottom: 1px solid rgba(167, 139, 250, 0.16) !important;
+}
+
+.brand-mark,
+.btn-primary,
+.btn-spin,
+.nav-tab.active,
+.pill.active,
+.next-page-fab {
+  background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%) !important;
+  border-color: rgba(196, 181, 253, 0.32) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 16px rgba(124, 58, 237, 0.34) !important;
+}
+
+.btn-primary:hover,
+.btn-spin:hover,
+.next-page-fab:hover {
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%) !important;
+}
+
+.hero-badge,
+.focus-badge {
+  background: rgba(124, 58, 237, 0.16) !important;
+  border: 1px solid rgba(167, 139, 250, 0.32) !important;
+  color: #c4b5fd !important;
+}
+
+.grad-text {
+  background: linear-gradient(90deg, #a78bfa, #c084fc) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+
+.overall-bar-fill,
+.card-prog-fill {
+  background: linear-gradient(90deg, #7c3aed, #a78bfa) !important;
+}
+
+/* Pure dark obsidian cards matching the reference image */
+#page-home .stat-card,
+#page-home .snapshot-card,
+#page-home .roadmap-step,
+#page-home .future-card,
+#page-home .pattern-card,
+#page-languages .stat-card,
+#page-languages .lang-card,
+#page-languages .focus-card,
+#page-languages .progress-panel,
+#page-languages .guide-card,
+#page-languages .mini-cal-widget,
+#page-languages .dist-section,
+#page-aptitude .stat-card,
+#page-aptitude .apt-card,
+#page-aptitude .guide-card,
+#page-aptitude .mini-cal-widget,
+#page-english .eng-card,
+#page-english .posture-card,
+#page-english .note-doc-card,
+#page-english .check-item,
+#page-english .mini-cal-widget,
+#page-projects .feedback-card {
+  background: rgba(11, 9, 19, 0.88) !important;
+  border: 1px solid rgba(167, 139, 250, 0.16) !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.52) !important;
+}
+
+#page-languages .lang-card:hover,
+#page-home .snapshot-card:hover,
+#page-home .roadmap-step:hover,
+#page-home .future-card:hover,
+#page-home .pattern-card:hover,
+#page-aptitude .apt-card:hover,
+#page-english .eng-card:hover,
+#page-english .posture-card:hover,
+#page-english .note-doc-card:hover,
+.guide-card:hover {
+  border-color: rgba(167, 139, 250, 0.45) !important;
+  background: rgba(19, 14, 34, 0.92) !important;
+}
+
+/* Right-side tilted macOS code editor / laptop window */
+.bg-laptop-window {
+  position: fixed;
+  right: -1.5vw;
+  top: 22vh;
+  width: min(440px, 38vw);
+  background: rgba(15, 11, 28, 0.72);
+  border: 1px solid rgba(167, 139, 250, 0.24);
+  border-radius: 16px;
+  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.65), 0 0 42px rgba(124, 58, 237, 0.22);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.42;
+  transform: perspective(1100px) rotateY(-14deg) rotateX(4deg);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  user-select: none;
+}
+
+.bg-laptop-window.fade-out .bg-win-body {
+  opacity: 0;
+  transform: translateY(5px);
+}
+
+.bg-win-head {
+  display: flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.65rem 0.9rem;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(167, 139, 250, 0.14);
+}
+
+.win-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.win-red {
+  background: #ef4444;
+}
+
+.win-yellow {
+  background: #f59e0b;
+}
+
+.win-green {
+  background: #22c55e;
+}
+
+.bg-win-lang {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: #a78bfa;
+  letter-spacing: 0.04em;
+}
+
+.bg-win-body {
+  display: flex;
+  gap: 0.85rem;
+  padding: 1rem 1.1rem 1.2rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  line-height: 1.72;
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.bg-win-lines {
+  margin: 0;
+  color: rgba(167, 139, 250, 0.4);
+  text-align: right;
+  user-select: none;
+}
+
+.bg-win-code {
+  margin: 0;
+  color: #e9d5ff;
+  white-space: pre;
+}
+
+.wc-cmt {
+  color: #34d399;
+}
+
+.wc-kw {
+  color: #c084fc;
+  font-weight: 600;
+}
+
+.wc-fn {
+  color: #fbbf24;
+}
+
+.wc-str {
+  color: #7dd3fc;
+}
+
+@media (max-width: 900px) {
+  .bg-laptop-window {
+    width: 280px;
+    right: -30px;
+    top: auto;
+    bottom: 86px;
+    opacity: 0.16;
+  }
+}
+
+/* ==================== V21: COMPACT RIGHT-SIDE LAPTOP + SOFT BACKGROUND COLOR TRANSITION ==================== */
+
+@keyframes bgVioletShift {
+  0% {
+    background-position: 0% 30%;
+  }
+
+  50% {
+    background-position: 100% 70%;
+  }
+
+  100% {
+    background-position: 0% 30%;
+  }
+}
+
+body {
+  background: linear-gradient(135deg, #07060f 0%, #110b24 30%, #1c113d 55%, #0f0a20 80%, #090711 100%) !important;
+  background-size: 240% 240% !important;
+  background-attachment: fixed !important;
+  animation: bgVioletShift 18s ease-in-out infinite !important;
+}
+
+.bg-laptop-unit {
+  position: fixed;
+  right: 18px;
+  top: 24vh;
+  width: 285px;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.72;
+  transform: perspective(1000px) rotateY(-12deg) rotateX(3deg);
+  user-select: none;
+}
+
+.bg-laptop-unit.fade-out .bg-win-body {
+  opacity: 0;
+  transform: translateY(4px);
+}
+
+.bg-laptop-screen {
+  background: rgba(14, 10, 26, 0.92);
+  border: 2px solid rgba(167, 139, 250, 0.34);
+  border-bottom-width: 4px;
+  border-radius: 12px 12px 4px 4px;
+  overflow: hidden;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.65), 0 0 28px rgba(124, 58, 237, 0.25);
+}
+
+.bg-laptop-screen .bg-win-body {
+  font-size: 0.72rem;
+  line-height: 1.55;
+  padding: 0.75rem 0.8rem 0.9rem;
+  gap: 0.6rem;
+}
+
+.bg-laptop-base {
+  height: 11px;
+  width: 112%;
+  margin-left: -6%;
+  background: linear-gradient(180deg, #3b3356 0%, #1d1830 100%);
+  border: 1px solid rgba(196, 181, 253, 0.25);
+  border-radius: 2px 2px 10px 10px;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.55);
+}
+
+.bg-laptop-notch {
+  width: 44px;
+  height: 3px;
+  border-radius: 0 0 4px 4px;
+  background: rgba(196, 181, 253, 0.35);
+}
+
+@media (max-width: 1100px) {
+  .bg-laptop-unit {
+    width: 220px;
+    right: 10px;
+    top: auto;
+    bottom: 84px;
+    opacity: 0.28;
+  }
+}
+
+@media (max-width: 680px) {
+  .bg-laptop-unit {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body {
+    animation: none !important;
+  }
+}
+
+/* ==================== V22: EXACT REFERENCE WAVE + RIBBON BACKGROUND LAYER ==================== */
+body {
+  background: #090712 !important;
+  animation: none !important;
+}
+
+.bg-wave-svg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -2;
+  display: block;
+}
+
+/* Blend the tilted right-side laptop smoothly into the purple glow like the reference */
+.bg-laptop-unit {
+  right: 14px;
+  top: 23vh;
+  width: 300px;
+  opacity: 0.78;
+  transform: perspective(1050px) rotateY(-14deg) rotateX(4deg) rotateZ(-2deg);
+}
+
+.bg-laptop-screen {
+  background: linear-gradient(155deg, rgba(24, 18, 42, 0.92), rgba(10, 8, 19, 0.96));
+  border-color: rgba(167, 139, 250, 0.36);
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.7), 0 0 42px rgba(124, 58, 237, 0.28);
+}
+
+html[data-theme="light"] .bg-wave-svg {
+  opacity: 0.12;
+}
+
+/* ==================== V23: 100% PIXEL-SAMPLED REFERENCE IMAGE HEX COLORS ==================== */
+body {
+  background: #07080D !important;
+  color: #f4f3f9 !important;
+}
+
+.topbar {
+  background: rgba(8, 9, 14, 0.90) !important;
+  border-bottom: 1px solid rgba(51, 35, 82, 0.55) !important;
+}
+
+#page-home .stat-card,
+#page-home .snapshot-card,
+#page-home .roadmap-step,
+#page-home .future-card,
+#page-home .pattern-card,
+#page-languages .stat-card,
+#page-languages .lang-card,
+#page-languages .focus-card,
+#page-languages .progress-panel,
+#page-languages .guide-card,
+#page-languages .mini-cal-widget,
+#page-languages .dist-section,
+#page-aptitude .stat-card,
+#page-aptitude .apt-card,
+#page-aptitude .guide-card,
+#page-aptitude .mini-cal-widget,
+#page-english .eng-card,
+#page-english .posture-card,
+#page-english .note-doc-card,
+#page-english .check-item,
+#page-english .mini-cal-widget,
+#page-projects .feedback-card {
+  background: rgba(11, 11, 21, 0.88) !important;
+  border: 1px solid rgba(39, 33, 69, 0.95) !important;
+}
+
+#page-languages .lang-card:hover,
+#page-home .snapshot-card:hover,
+#page-home .roadmap-step:hover,
+#page-home .future-card:hover,
+#page-home .pattern-card:hover,
+#page-aptitude .apt-card:hover,
+#page-english .eng-card:hover,
+#page-english .posture-card:hover,
+#page-english .note-doc-card:hover,
+.guide-card:hover {
+  background: rgba(23, 21, 43, 0.92) !important;
+  border-color: rgba(83, 66, 128, 0.85) !important;
+}
+
+.bg-laptop-screen {
+  background: linear-gradient(155deg, #17152B 0%, #090911 100%) !important;
+  border-color: rgba(51, 35, 82, 0.9) !important;
+}
+
+/* ==================== V24: USER EXACT CUSTOM CSS THEME & LAPTOP ==================== */
+
+.bg-wave-svg,
+.domain-marks .bg-laptop-unit {
+  display: none !important;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 90% 50%, rgba(105, 65, 190, 0.20), transparent 45%),
+    radial-gradient(ellipse at 5% 10%, rgba(95, 55, 160, 0.15), transparent 35%),
+    linear-gradient(120deg, #11101b, #080810, #151020) !important;
+  background-attachment: fixed !important;
+  color: #ffffff !important;
+}
+
+.topbar {
+  background: rgba(8, 8, 16, 0.88) !important;
+  border-bottom: 1px solid rgba(118, 80, 168, 0.35) !important;
+}
+
+.custom-hero-split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: 4.5rem 0 2.5rem;
+  text-align: left;
+  width: 100%;
+}
+
+.custom-hero-content {
+  max-width: 650px;
+  flex: 1;
+  z-index: 2;
+}
+
+.custom-tag {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid #7650a8;
+  border-radius: 30px;
+  color: #d2b8ff;
+  font-size: 0.84rem;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.custom-hero-content h1 {
+  font-size: clamp(38px, 4.6vw, 66px);
+  line-height: 1.1;
+  font-weight: 800;
+  margin: 0;
+}
+
+.custom-hero-content h1 span {
+  display: block;
+  color: #a56aff;
+}
+
+.custom-hero-content p {
+  color: #aaa8b7;
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 22px 0;
+}
+
+.btn-primary,
+.btn-spin,
+.nav-tab.active,
+.pill.active,
+.next-page-fab,
+.brand-mark {
+  background: linear-gradient(90deg, #7844e8, #9b56ef) !important;
+  border: none !important;
+  color: #ffffff !important;
+}
+
+.btn-primary:hover,
+.btn-spin:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 10px 30px #7942e855 !important;
+}
+
+/* USER EXACT LAPTOP */
+.laptop-area {
+  width: 46%;
+  perspective: 1000px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.laptop {
+  width: 100%;
+  max-width: 520px;
+  transform: rotateY(-8deg) rotateX(3deg);
+  transition: 0.5s;
+}
+
+.laptop:hover {
+  transform: rotateY(0deg) translateY(-8px);
+}
+
+.screen {
+  min-height: 310px;
+  background: linear-gradient(145deg, #171729, #090912);
+  border: 5px solid #29283b;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 0 45px #7942e822;
+}
+
+.dots {
+  display: flex;
+  gap: 9px;
+  margin-bottom: 30px;
+}
+
+.dots i {
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  background: #f05b68;
+  display: inline-block;
+}
+
+.dots i:nth-child(2) {
+  background: #eebc48;
+}
+
+.dots i:nth-child(3) {
+  background: #4acb78;
+}
+
+.code {
+  font-family: var(--font-mono), monospace;
+  font-size: 18px;
+  line-height: 1.95;
+  color: #d6d3e8;
+}
+
+.code .green {
+  color: #78bd82;
+}
+
+.code span {
+  color: #d779e9;
+}
+
+.code .indent {
+  padding-left: 32px;
+  color: #e7a46b;
+}
+
+.keyboard {
+  width: 110%;
+  height: 17px;
+  margin-left: -5%;
+  background: linear-gradient(90deg, #55516c, #252436, #55516c);
+  border-radius: 3px 3px 15px 15px;
+  box-shadow: 0 15px 25px #0008;
+}
+
+@media (max-width: 850px) {
+  .custom-hero-split {
+    flex-direction: column;
+    text-align: center;
+    padding: 2.5rem 0 1.5rem;
+    gap: 2.2rem;
+  }
+
+  .laptop-area {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .screen {
+    min-height: 240px;
+  }
+
+  .custom-hero-content p {
+    font-size: 16px;
+  }
+
+  .code {
+    font-size: 15px;
+  }
+}
+
+/* ==================== V25: USER EXACT DIAGONAL LIGHT BANDS & FLOATING LAPTOP ==================== */
+
+body {
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 95% 55%, rgba(111, 65, 210, 0.35), transparent 45%),
+    radial-gradient(ellipse at 5% 5%, rgba(92, 57, 157, 0.28), transparent 38%),
+    linear-gradient(115deg, #171323 0%, #090910 48%, #171126 100%) !important;
+  background-attachment: fixed !important;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(145deg,
+      transparent 35%,
+      rgba(111, 72, 190, 0.16) 36%,
+      rgba(111, 72, 190, 0.16) 43%,
+      transparent 44%),
+    linear-gradient(165deg,
+      transparent 53%,
+      rgba(130, 91, 210, 0.12) 54%,
+      rgba(130, 91, 210, 0.12) 62%,
+      transparent 63%);
+  pointer-events: none;
+}
+
+.laptop-area {
+  width: 48%;
+  position: relative;
+  perspective: 1200px;
+}
+
+@keyframes laptopFloat {
+
+  0%,
+  100% {
+    transform: rotateY(-12deg) translateY(0);
+  }
+
+  50% {
+    transform: rotateY(-8deg) translateY(-12px);
+  }
+}
+
+.laptop {
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+  transform: rotateY(-12deg) rotateX(4deg);
+  filter:
+    drop-shadow(0 25px 35px rgba(0, 0, 0, 0.6)) drop-shadow(0 0 30px rgba(120, 70, 220, 0.15));
+  animation: laptopFloat 5s ease-in-out infinite !important;
+}
+
+.screen {
+  min-height: 350px;
+  background: #10101d;
+  border: 5px solid #343047;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow:
+    inset 0 0 30px rgba(115, 75, 200, 0.08),
+    0 0 45px rgba(112, 65, 210, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .laptop {
+    animation: none !important;
+  }
+}
+
+/* ==================== V26: ENHANCED MACBOOK-STYLE LAPTOP DETAILS ==================== */
+.screen {
+  position: relative;
+  border-color: #3d3756 !important;
+  background: linear-gradient(150deg, #141226 0%, #0b0a16 100%) !important;
+}
+
+.laptop-cam {
+  position: absolute;
+  top: 7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #4b4368;
+  box-shadow: 0 0 0 2px #1c182e;
+}
+
+.win-file {
+  margin-left: auto;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.72rem;
+  color: #8f84b8;
+  letter-spacing: 0.03em;
+}
+
+@keyframes blinkCursor {
+
+  0%,
+  49% {
+    opacity: 1;
+  }
+
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.code-cursor {
+  display: inline-block;
+  width: 9px;
+  height: 18px;
+  margin-left: 4px;
+  vertical-align: -3px;
+  background: #a56aff;
+  border-radius: 2px;
+  animation: blinkCursor 1s steps(1) infinite !important;
+}
+
+.keyboard {
+  height: 19px !important;
+  width: 112% !important;
+  margin-left: -6% !important;
+  background: linear-gradient(90deg, #3c3754 0%, #5e577a 22%, #29253d 50%, #5e577a 78%, #3c3754 100%) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 3px 3px 16px 16px !important;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 18px 28px rgba(0, 0, 0, 0.65) !important;
+}
+
+.kb-notch {
+  width: 64px;
+  height: 5px;
+  border-radius: 0 0 6px 6px;
+  background: rgba(15, 12, 26, 0.65);
+  margin-top: 1px;
+}
+
+.laptop-shadow {
+  width: 88%;
+  height: 16px;
+  margin: 10px auto 0;
+  background: radial-gradient(ellipse at center, rgba(120, 70, 220, 0.32), transparent 72%);
+  filter: blur(6px);
+}
+
+/* ==================== V27: EXACT BACKGROUND + GENERATED PHOTOREALISTIC LAPTOP IMAGE ==================== */
+body {
+  background:
+    radial-gradient(ellipse at 100% 55%, rgba(103, 70, 190, 0.30), transparent 48%),
+    radial-gradient(ellipse at 0% 0%, rgba(90, 65, 160, 0.25), transparent 38%),
+    linear-gradient(115deg, #171323, #090910 50%, #171323) !important;
+  background-attachment: fixed !important;
+}
+
+body::before {
+  background:
+    linear-gradient(145deg,
+      transparent 35%,
+      rgba(119, 77, 205, 0.17) 36%,
+      rgba(119, 77, 205, 0.17) 44%,
+      transparent 45%),
+    linear-gradient(165deg,
+      transparent 55%,
+      rgba(120, 90, 200, 0.12) 56%,
+      rgba(120, 90, 200, 0.12) 63%,
+      transparent 64%) !important;
+}
+
+.laptop-scene {
+  width: 48%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+}
+
+@keyframes floatLaptop {
+
+  0%,
+  100% {
+    transform: rotateY(-6deg) translateY(0);
+  }
+
+  50% {
+    transform: rotateY(-2deg) translateY(-10px);
+  }
+}
+
+.laptop-img-wrap {
+  width: 100%;
+  max-width: 560px;
+  border-radius: 22px;
+  overflow: hidden;
+  filter:
+    drop-shadow(0 25px 35px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 38px rgba(120, 70, 197, 0.28));
+  animation: floatLaptop 5s ease-in-out infinite !important;
+}
+
+.laptop-hero-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 22px;
+  border: 1px solid rgba(167, 139, 250, 0.24);
+}
+
+@media (max-width: 850px) {
+  .laptop-scene {
+    width: 100%;
+    margin: 1rem auto 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .laptop-img-wrap {
+    animation: none !important;
+  }
+}
+
+/* ==================== V28: GUARANTEE DIAGONAL LIGHT BANDS RENDER CLEARLY ==================== */
+html {
+  background: #090910 !important;
+}
+
+.bg-aurora,
+.bg-glow,
+.bg-particles,
+.bg-wave-svg,
+.domain-marks .bg-laptop-unit {
+  display: none !important;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 100% 55%, rgba(103, 70, 190, 0.30), transparent 48%),
+    radial-gradient(ellipse at 0% 0%, rgba(90, 65, 160, 0.25), transparent 38%),
+    linear-gradient(115deg, #171323, #090910 50%, #171323) !important;
+  background-attachment: fixed !important;
+}
+
+body::before {
+  content: "" !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  background:
+    linear-gradient(145deg,
+      transparent 35%,
+      rgba(119, 77, 205, 0.17) 36%,
+      rgba(119, 77, 205, 0.17) 44%,
+      transparent 45%),
+    linear-gradient(165deg,
+      transparent 55%,
+      rgba(120, 90, 200, 0.12) 56%,
+      rgba(120, 90, 200, 0.12) 63%,
+      transparent 64%) !important;
+}
+
+.topbar,
+main,
+.footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* ==================== V29: SMOOTH ANIMATIONS IN EXACT OBSIDIAN-PURPLE PALETTE ==================== */
+
+@keyframes diagonalBandDrift {
+  0% {
+    transform: translate3d(-3%, -2%, 0) scale(1);
+    opacity: 0.78;
+  }
+
+  50% {
+    transform: translate3d(3%, 2%, 0) scale(1.06);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translate3d(-2%, 3%, 0) scale(1.02);
+    opacity: 0.84;
+  }
+}
+
+@keyframes purpleGlowBreath {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.65;
+  }
+
+  50% {
+    transform: translate3d(-2%, 2%, 0) scale(1.12);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translate3d(2%, -1%, 0) scale(1.04);
+    opacity: 0.72;
+  }
+}
+
+body::before {
+  animation: diagonalBandDrift 14s ease-in-out infinite alternate !important;
+  will-change: transform, opacity;
+}
+
+body::after {
+  content: "" !important;
+  position: fixed !important;
+  inset: -10% !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  background:
+    radial-gradient(ellipse 46% 38% at 90% 52%, rgba(103, 70, 190, 0.28), transparent 62%),
+    radial-gradient(ellipse 40% 34% at 10% 12%, rgba(90, 65, 160, 0.24), transparent 60%),
+    radial-gradient(ellipse 44% 26% at 50% 96%, rgba(119, 77, 205, 0.22), transparent 65%);
+  animation: purpleGlowBreath 12s ease-in-out infinite alternate !important;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  body::before,
+  body::after {
+    animation: none !important;
+  }
+}
+
+/* ==================== V30: EXACT USER BACKGROUND REPLACEMENT ==================== */
+
+html,
+body {
+  margin: 0;
+  background: #090910 !important;
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 100% 55%,
+      rgba(91, 65, 190, 0.28) 0%,
+      transparent 48%),
+    radial-gradient(ellipse at 0% 0%,
+      rgba(67, 54, 135, 0.35) 0%,
+      transparent 35%),
+    linear-gradient(115deg,
+      #171323 0%,
+      #0b0a12 45%,
+      #11101c 100%) !important;
+  background-attachment: fixed !important;
+}
+
+body::before {
+  content: "" !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  background:
+    linear-gradient(145deg,
+      transparent 38%,
+      rgba(105, 76, 190, 0.18) 39%,
+      rgba(105, 76, 190, 0.18) 46%,
+      transparent 47%),
+    linear-gradient(165deg,
+      transparent 52%,
+      rgba(88, 77, 160, 0.14) 53%,
+      rgba(88, 77, 160, 0.14) 61%,
+      transparent 62%) !important;
+}
+
+body::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* ==================== V31: GLOBAL EXACT OBSIDIAN-VIOLET BG + PURE BLACK CARDS ==================== */
+html,
+body {
+  background: #07080D !important;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 52% 48% at 6% 10%, #1E1937 0%, transparent 62%),
+    radial-gradient(ellipse 50% 52% at 88% 58%, #272145 0%, rgba(23, 21, 43, 0.5) 45%, transparent 72%),
+    radial-gradient(ellipse 68% 32% at 15% 100%, #332352 0%, transparent 65%),
+    linear-gradient(155deg, #08090E 0%, #07080D 52%, #0B0B15 100%) !important;
+  background-attachment: fixed !important;
+}
+
+/* Pure black cards across ALL 5 pages */
+#page-home .stat-card,
+#page-home .snapshot-card,
+#page-home .roadmap-step,
+#page-home .future-card,
+#page-home .pattern-card,
+#page-languages .stat-card,
+#page-languages .lang-card,
+#page-languages .focus-card,
+#page-languages .progress-panel,
+#page-languages .guide-card,
+#page-languages .mini-cal-widget,
+#page-languages .dist-section,
+#page-aptitude .stat-card,
+#page-aptitude .apt-card,
+#page-aptitude .guide-card,
+#page-aptitude .mini-cal-widget,
+#page-english .eng-card,
+#page-english .posture-card,
+#page-english .note-doc-card,
+#page-english .check-item,
+#page-english .mini-cal-widget,
+#page-projects .feedback-card {
+  background: #09090F !important;
+  border: 1px solid #272145 !important;
+}
+
+.topbar {
+  background: #08090E !important;
+  border-bottom: 1px solid #272145 !important;
+}
+
+.footer {
+  background: #07080D !important;
+  border-top: 1px solid #272145 !important;
+}
+
+/* ==================== V32: EXACT MATCH TO REFERENCE SCREENSHOT ==================== */
+html,
+body {
+  background: #080810 !important;
+  color: #ffffff !important;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 42% 38% at 8% 12%, rgba(76, 48, 138, 0.28) 0%, transparent 65%),
+    radial-gradient(ellipse 46% 48% at 88% 58%, rgba(109, 60, 198, 0.34) 0%, rgba(45, 25, 88, 0.18) 45%, transparent 72%),
+    radial-gradient(ellipse 65% 24% at 15% 100%, rgba(78, 46, 138, 0.36) 0%, transparent 68%),
+    radial-gradient(ellipse 55% 22% at 85% 100%, rgba(68, 40, 125, 0.30) 0%, transparent 68%),
+    #080810 !important;
+  background-attachment: fixed !important;
+}
+
+/* Remove harsh diagonal stripes so it matches the smooth image glow */
+body::before {
+  background:
+    linear-gradient(150deg, transparent 42%, rgba(109, 60, 198, 0.08) 45%, rgba(109, 60, 198, 0.08) 52%, transparent 56%) !important;
+}
+
+.topbar {
+  background: rgba(11, 10, 19, 0.92) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Translucent dark-black cards matching the 4 bottom cards in the image */
+#page-home .stat-card,
+#page-home .snapshot-card,
+#page-home .roadmap-step,
+#page-home .future-card,
+#page-home .pattern-card,
+#page-languages .stat-card,
+#page-languages .lang-card,
+#page-languages .focus-card,
+#page-languages .progress-panel,
+#page-languages .guide-card,
+#page-languages .mini-cal-widget,
+#page-languages .dist-section,
+#page-aptitude .stat-card,
+#page-aptitude .apt-card,
+#page-aptitude .guide-card,
+#page-aptitude .mini-cal-widget,
+#page-english .eng-card,
+#page-english .posture-card,
+#page-english .note-doc-card,
+#page-english .check-item,
+#page-english .mini-cal-widget,
+#page-projects .feedback-card {
+  background: rgba(14, 13, 22, 0.78) !important;
+  border: 1px solid rgba(167, 139, 250, 0.20) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+}
+
+#page-languages .lang-card:hover,
+#page-home .snapshot-card:hover,
+#page-home .roadmap-step:hover,
+#page-home .future-card:hover,
+#page-home .pattern-card:hover,
+#page-aptitude .apt-card:hover,
+#page-english .eng-card:hover,
+#page-english .posture-card:hover,
+#page-english .note-doc-card:hover,
+.guide-card:hover {
+  background: rgba(24, 21, 40, 0.88) !important;
+  border-color: rgba(167, 139, 250, 0.48) !important;
+}
+
+/* Blend the right-side laptop image seamlessly into the background (no hard box border) */
+.laptop-img-wrap {
+  border-radius: 0 !important;
+  filter: drop-shadow(0 20px 45px rgba(109, 60, 198, 0.32)) !important;
+}
+
+.laptop-hero-img {
+  border: none !important;
+  border-radius: 18px !important;
+  -webkit-mask-image: radial-gradient(ellipse 88% 88% at 50% 50%, #000 68%, transparent 100%);
+  mask-image: radial-gradient(ellipse 88% 88% at 50% 50%, #000 68%, transparent 100%);
+}
+
+/* ==================== V33: CRYSTAL-CLEAR RIGHT-SIDE LAPTOP IMAGE ==================== */
+.custom-hero-split {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 2.5rem !important;
+  padding: 3rem 0 2rem !important;
+}
+
+.laptop-scene {
+  width: 48% !important;
+  flex-shrink: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.laptop-img-wrap {
+  width: 100% !important;
+  max-width: 560px !important;
+  overflow: visible !important;
+  filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.7)) drop-shadow(0 0 36px rgba(124, 58, 237, 0.28)) !important;
+}
+
+.laptop-hero-img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  border-radius: 18px !important;
+  border: 1px solid rgba(167, 139, 250, 0.22) !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+
+@media (max-width: 850px) {
+  .custom-hero-split {
+    flex-direction: column !important;
+  }
+
+  .laptop-scene {
+    width: 100% !important;
+  }
+}
+
+/* ==================== V34: USER EXACT PURPLE THEME & BACKGROUND SVG EDITOR ==================== */
+html {
+  background: #0b0a14 !important;
+}
+
+body {
+  background: transparent !important;
+  color: #fff !important;
+}
+
+.bg-aurora,
+.bg-glow,
+#bgParticles,
+.laptop-scene {
+  display: none !important;
+}
+
+body::before {
+  content: "" !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: -2 !important;
+  pointer-events: none !important;
+  background:
+    radial-gradient(ellipse 45% 18% at 75% 12%, #3b2a6e66, transparent 70%),
+    radial-gradient(ellipse 35% 55% at 105% 65%, #6d4ce699, transparent 70%),
+    radial-gradient(ellipse 70% 20% at 10% 105%, #5b2d8e88, transparent 70%),
+    radial-gradient(ellipse 40% 35% at 0% 0%, #2a1c4d88, transparent 70%),
+    #0b0a14 !important;
+}
+
+body::after {
+  content: "" !important;
+  display: block !important;
+  position: fixed !important;
+  z-index: -1 !important;
+  pointer-events: none !important;
+  right: -40px !important;
+  top: 22% !important;
+  width: 42vw !important;
+  aspect-ratio: 5 / 4 !important;
+  transform: perspective(900px) rotateY(-18deg) rotate(-7deg) !important;
+  opacity: .75 !important;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400' font-family='monospace' font-size='22' fill='white'%3E%3Crect width='500' height='400' rx='22' fill='%23161528'/%3E%3Ccircle cx='30' cy='28' r='9' fill='%23ef4444'/%3E%3Ccircle cx='58' cy='28' r='9' fill='%23eab308'/%3E%3Ccircle cx='86' cy='28' r='9' fill='%2322c55e'/%3E%3Ctext x='40' y='100' fill='%237cbf6b'%3E%23 Dream. Code. Achieve.%3C/text%3E%3Ctext x='40' y='170'%3E%3Ctspan fill='%23d65fd6'%3Ewhile%3C/tspan%3E (curiosity) %7B%3C/text%3E%3Ctext x='80' y='215' fill='%23f59e5b'%3Elearn();%3C/text%3E%3Ctext x='80' y='255' fill='%23f59e5b'%3Epractice();%3C/text%3E%3Ctext x='80' y='295' fill='%23f59e5b'%3Egrow();%3C/text%3E%3Ctext x='40' y='340'%3E%7D%3C/text%3E%3C/svg%3E") center / contain no-repeat !important;
+}
+
+.topbar {
+  background: #0d0c18e6 !important;
+  border-bottom: 1px solid #ffffff18 !important;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #6d45e0, #9461fb) !important;
+}
+
+@media (max-width: 800px) {
+  body::after {
+    display: none !important;
+  }
+}
+
+/* ==================== V35: PIN LAPTOP STRICTLY RIGHT + SMOOTH PURPLE TRANSITION ==================== */
+body::after {
+  left: auto !important;
+  right: 24px !important;
+  top: 20% !important;
+  width: min(420px, 33vw) !important;
+}
+
+@keyframes purpleGlowTransition {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+    filter: hue-rotate(0deg) brightness(1);
+  }
+
+  50% {
+    transform: scale(1.06) translate3d(-1.5%, 1.5%, 0);
+    filter: hue-rotate(12deg) brightness(1.1);
+  }
+
+  100% {
+    transform: scale(1.02) translate3d(1%, -1%, 0);
+    filter: hue-rotate(-8deg) brightness(0.96);
+  }
+}
+
+body::before {
+  animation: purpleGlowTransition 14s ease-in-out infinite alternate !important;
+  will-change: transform, filter;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    animation: none !important;
+  }
+}
+
+/* ==================== V36: USER EXACT DARK BLACK + PURPLE TEMPLATE VARIABLES ==================== */
+html[data-theme],
+html[data-theme] #page-home,
+html[data-theme] #page-languages,
+html[data-theme] #page-aptitude,
+html[data-theme] #page-english,
+html[data-theme] #page-projects {
+  --bg: #0b0a14;
+  --bg-elev: #12111f;
+  --surface: #14132299;
+  --surface-solid: #141322;
+  --surface-hover: #1d1b30;
+  --border: #ffffff17;
+  --border-strong: #9461fb55;
+  --text: #ffffff;
+  --text-muted: #a3a1b5;
+  --text-dim: #77758a;
+  --accent: #9461fb;
+  --accent-soft: #9461fb29;
+  --code-bg: #100f1c;
+}
+
+html[data-theme] #page-home .stat-card,
+html[data-theme] #page-home .snapshot-card,
+html[data-theme] #page-home .roadmap-step,
+html[data-theme] #page-home .future-card,
+html[data-theme] #page-home .pattern-card,
+html[data-theme] #page-languages .stat-card,
+html[data-theme] #page-languages .lang-card,
+html[data-theme] #page-languages .focus-card,
+html[data-theme] #page-languages .progress-panel,
+html[data-theme] #page-languages .guide-card,
+html[data-theme] #page-languages .mini-cal-widget,
+html[data-theme] #page-languages .dist-section,
+html[data-theme] #page-aptitude .stat-card,
+html[data-theme] #page-aptitude .apt-card,
+html[data-theme] #page-aptitude .guide-card,
+html[data-theme] #page-aptitude .mini-cal-widget,
+html[data-theme] #page-english .eng-card,
+html[data-theme] #page-english .posture-card,
+html[data-theme] #page-english .note-doc-card,
+html[data-theme] #page-english .check-item,
+html[data-theme] #page-english .mini-cal-widget,
+html[data-theme] #page-projects .feedback-card {
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+}
+
+html[data-theme] #page-languages .lang-card:hover,
+html[data-theme] #page-home .snapshot-card:hover,
+html[data-theme] #page-home .roadmap-step:hover,
+html[data-theme] #page-home .future-card:hover,
+html[data-theme] #page-home .pattern-card:hover,
+html[data-theme] #page-aptitude .apt-card:hover,
+html[data-theme] #page-english .eng-card:hover,
+html[data-theme] #page-english .posture-card:hover,
+html[data-theme] #page-english .note-doc-card:hover,
+html[data-theme] .guide-card:hover {
+  background: var(--surface-hover) !important;
+  border-color: var(--border-strong) !important;
+}
+
+html[data-theme] .pill.active,
+html[data-theme] .btn-primary {
+  background: linear-gradient(90deg, #6d45e0, #9461fb) !important;
+  border-color: #9461fb66 !important;
+  color: #fff !important;
+}
+
+/* ==================== V37: RICHER PURPLE BG + BOTH LEFT & RIGHT CODE BLACKBOARDS ==================== */
+body::before {
+  background:
+    radial-gradient(ellipse 46% 32% at 10% 18%, rgba(148, 97, 251, 0.34), transparent 68%),
+    radial-gradient(ellipse 48% 52% at 96% 58%, rgba(109, 69, 224, 0.42), transparent 68%),
+    radial-gradient(ellipse 60% 26% at 18% 98%, rgba(124, 58, 237, 0.32), transparent 68%),
+    radial-gradient(ellipse 50% 24% at 82% 8%, rgba(168, 85, 247, 0.24), transparent 68%),
+    #0b0a14 !important;
+}
+
+/* Left-side tilted dark code blackboard */
+.bg-left-board {
+  position: fixed;
+  left: -24px;
+  top: 26%;
+  width: min(370px, 28vw);
+  background: #141322;
+  border: 1px solid rgba(148, 97, 251, 0.32);
+  border-radius: 18px;
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.65), 0 0 36px rgba(148, 97, 251, 0.18);
+  transform: perspective(900px) rotateY(18deg) rotate(6deg);
+  opacity: 0.68;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+  user-select: none;
+}
+
+.bg-left-code {
+  margin: 0;
+  padding: 1rem 1.2rem 1.35rem;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.85rem;
+  line-height: 1.75;
+  color: #e9e5ff;
+  white-space: pre;
+}
+
+@media (max-width: 1120px) {
+
+  .bg-left-board,
+  body::after {
+    opacity: 0.25 !important;
+  }
+}
+
+@media (max-width: 800px) {
+
+  .bg-left-board,
+  body::after {
+    display: none !important;
+  }
+}
+
+/* ==================== V38: SMOOTH BACKGROUND & CODE BOARD COLOR TRANSITION ==================== */
+@keyframes smoothColorShift {
+  0% {
+    filter: hue-rotate(0deg) saturate(1);
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+
+  33% {
+    filter: hue-rotate(28deg) saturate(1.15);
+    transform: scale(1.05) translate3d(-1%, 1%, 0);
+  }
+
+  66% {
+    filter: hue-rotate(-24deg) saturate(1.12);
+    transform: scale(1.03) translate3d(1%, -1%, 0);
+  }
+
+  100% {
+    filter: hue-rotate(0deg) saturate(1);
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+body::before {
+  animation: smoothColorShift 12s ease-in-out infinite !important;
+  will-change: filter, transform;
+}
+
+.bg-left-board,
+body::after {
+  transition: filter 1.2s ease, opacity 0.6s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    animation: none !important;
+  }
+}
+
+/* ==================== V39: DARK BLACK + LIGHT PURPLE SPREAD + MAGNETO SHINY BLACK CORNERS/CARDS ==================== */
+html,
+body {
+  background: #050507 !important;
+}
+
+body::before {
+  background:
+    /* Dark Magneto Shiny Black corners framing the edges */
+    radial-gradient(ellipse 38% 36% at 0% 0%, #050508 0%, transparent 72%),
+    radial-gradient(ellipse 38% 36% at 100% 0%, #050508 0%, transparent 72%),
+    radial-gradient(ellipse 38% 36% at 0% 100%, #050508 0%, transparent 72%),
+    radial-gradient(ellipse 38% 36% at 100% 100%, #050508 0%, transparent 72%),
+    /* Soft Light Purple gently spreading across the dark black canvas */
+    radial-gradient(ellipse 52% 40% at 22% 28%, rgba(192, 132, 252, 0.20), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 78% 58%, rgba(167, 139, 250, 0.24), transparent 70%),
+    radial-gradient(ellipse 58% 30% at 48% 88%, rgba(216, 180, 254, 0.16), transparent 70%),
+    #050507 !important;
+}
+
+/* Dark Magneto Shiny Black cards & corner widgets across ALL 5 sections */
+html[data-theme] #page-home .stat-card,
+html[data-theme] #page-home .snapshot-card,
+html[data-theme] #page-home .roadmap-step,
+html[data-theme] #page-home .future-card,
+html[data-theme] #page-home .pattern-card,
+html[data-theme] #page-languages .stat-card,
+html[data-theme] #page-languages .lang-card,
+html[data-theme] #page-languages .focus-card,
+html[data-theme] #page-languages .progress-panel,
+html[data-theme] #page-languages .guide-card,
+html[data-theme] #page-languages .mini-cal-widget,
+html[data-theme] #page-languages .dist-section,
+html[data-theme] #page-aptitude .stat-card,
+html[data-theme] #page-aptitude .apt-card,
+html[data-theme] #page-aptitude .guide-card,
+html[data-theme] #page-aptitude .mini-cal-widget,
+html[data-theme] #page-english .eng-card,
+html[data-theme] #page-english .posture-card,
+html[data-theme] #page-english .note-doc-card,
+html[data-theme] #page-english .check-item,
+html[data-theme] #page-english .mini-cal-widget,
+html[data-theme] #page-projects .feedback-card,
+.apt-timer-widget,
+.modal-card {
+  background: linear-gradient(155deg, rgba(28, 30, 38, 0.90) 0%, rgba(7, 8, 12, 0.96) 54%, rgba(18, 20, 28, 0.92) 100%) !important;
+  border: 1px solid rgba(192, 132, 252, 0.22) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 14px 32px rgba(0, 0, 0, 0.65) !important;
+}
+
+html[data-theme] #page-languages .lang-card:hover,
+html[data-theme] #page-home .snapshot-card:hover,
+html[data-theme] #page-home .roadmap-step:hover,
+html[data-theme] #page-home .future-card:hover,
+html[data-theme] #page-home .pattern-card:hover,
+html[data-theme] #page-aptitude .apt-card:hover,
+html[data-theme] #page-english .eng-card:hover,
+html[data-theme] #page-english .posture-card:hover,
+html[data-theme] #page-english .note-doc-card:hover,
+.guide-card:hover {
+  background: linear-gradient(155deg, rgba(36, 38, 48, 0.94) 0%, rgba(12, 13, 19, 0.98) 54%, rgba(24, 26, 36, 0.95) 100%) !important;
+  border-color: rgba(216, 180, 254, 0.48) !important;
+}
+
+/* ==================== V41: ENABLE TINY FALLING STARS CANVAS LAYER ==================== */
+#bgParticles {
+  display: block !important;
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: -1 !important;
+  pointer-events: none !important;
+  opacity: 0.9 !important;
 }
