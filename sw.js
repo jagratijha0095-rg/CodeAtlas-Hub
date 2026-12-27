@@ -1,5 +1,5 @@
 // Offline Service Worker for CodeAtlas Hub (fast loading on Android & Desktop)
-const CACHE_NAME = "codeatlas-hub-v1";
+const CACHE_NAME = "codeatlas-hub-v2";
 const ASSETS = [
   "./",
   "./index.html",
