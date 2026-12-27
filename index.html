@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#020205" />
+  <meta name="description" content="Jagravex: 100 programming languages, 1,038 aptitude & reasoning questions, English speaking, Debate/JAM/GD topics, resume templates, and interview prep." />
+  <meta name="author" content="Jagravex" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta property="og:title" content="Jagravex — 100 Languages, Aptitude & Interview Mastery" />
+  <meta property="og:description" content="Free interactive coding, aptitude, English communication, and placement preparation platform." />
+  <meta property="og:type" content="website" />
+  <link rel="manifest" href="manifest.json" />
+  <title>Jagravex — 100 Languages, Aptitude &amp; Interview Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=9" />
+</head>
+<body>
+  <!-- Animated Background Stack: Velvety Aurora + Bokeh + Shooting Stars -->
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <canvas id="bgParticles" class="bg-particles" aria-hidden="true"></canvas>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-3" aria-hidden="true"></div>
+  <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="Jagravex Home">
+        <span class="brand-mark">JX</span>
+        <span class="brand-text">
+          <strong>Jagravex</strong>
+          <small>Learn • Practice • Speak</small>
+        </span>
+      </a>
+
+      <!-- 4-Page Navigation Tabs -->
+      <nav class="main-nav" aria-label="Primary pages">
+        <button type="button" class="nav-tab active" data-nav="home">
+          <span class="nav-icon">🏠</span><span>Home</span>
+        </button>
+        <button type="button" class="nav-tab" data-nav="languages">
+          <span class="nav-icon">💻</span><span>100 Languages</span>
+        </button>
+        <button type="button" class="nav-tab" data-nav="aptitude">
+          <span class="nav-icon">🧠</span><span>Aptitude</span>
+        </button>
+        <button type="button" class="nav-tab" data-nav="english">
+          <span class="nav-icon">🎤</span><span>English &amp; Interview</span>
+        </button>
+        <button type="button" class="nav-tab" data-nav="projects">
+          <span class="nav-icon">📘</span><span>Projects &amp; Fields</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="openAdminTopBtn" type="button" class="btn btn-ghost" title="Open Owner Dashboard">
+          <span>👑</span>
+          <span class="hide-sm">Admin</span>
+        </button>
+
+        <button id="openProfileBtn" class="btn btn-profile" title="Open profile & sign in">
+          <span id="navProfileSticker">👤</span>
+          <span id="navProfileName" class="hide-sm">Profile</span>
+        </button>
+
+        <button id="openCalBtn" class="btn btn-ghost" title="Open Dec 2026 – 2027 Study Calendar">
+          <span>📅</span>
+          <span class="hide-sm">Calendar</span>
+        </button>
+
+        <button id="spinBtn" class="btn btn-spin" title="Free Spin: randomly pick your next language to learn">
+          <svg class="icon-spin-slow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 3v9l6.36 3.64"></path>
+            <circle cx="12" cy="12" r="2"></circle>
+          </svg>
+          <span class="hide-sm">Free Spin</span>
+        </button>
+
+        <button id="themeToggle" class="btn btn-icon" aria-label="Toggle dark or light theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== PAGE 1: HOME / INTRO & ROADMAP ==================== -->
+    <div id="page-home" class="page-view active">
+      <section class="hero home-hero">
+        <span class="hero-badge">All-in-One Career &amp; Coding Hub • 4 Interactive Pages</span>
+        <h1 class="home-title">Master <span class="grad-text">100 Languages</span>, Crack <span class="grad-text-2">Aptitude</span> &amp; Own Every <span class="grad-text-3">Interview</span></h1>
+        <p class="hero-sub">
+          Your complete coding and placement roadmap in one place: learn future-proof programming languages, practice original company-pattern aptitude questions with hints and short tricks, and master English communication, PPT presentations, and interview body posture — all organized with a built-in Dec 2026 &amp; 2027 study calendar.
+        </p>
+
+        <div class="home-cta-row">
+          <button type="button" class="btn btn-primary btn-lg" data-nav="languages">Explore 100 Languages →</button>
+          <button type="button" class="btn btn-ghost btn-lg" data-nav="aptitude">Practice Aptitude</button>
+          <button type="button" class="btn btn-ghost btn-lg" data-nav="english">English &amp; Interview Guide</button>
+          <button type="button" class="btn btn-outline btn-lg" id="homeOpenAdminBtn">👑 Owner Dashboard</button>
+        </div>
+
+        <!-- Live Snapshot Across All 3 Learning Modules -->
+        <div class="snapshot-grid">
+          <button type="button" class="snapshot-card" data-nav="languages">
+            <div class="snap-icon">💻</div>
+            <div class="snap-body">
+              <span class="snap-label">Languages Progress</span>
+              <strong id="homeLangProgress">0% (0/100 started)</strong>
+            </div>
+          </button>
+          <button type="button" class="snapshot-card" data-nav="aptitude">
+            <div class="snap-icon">🧠</div>
+            <div class="snap-body">
+              <span class="snap-label">Aptitude Progress</span>
+              <strong id="homeAptProgress">0/18 completed</strong>
+            </div>
+          </button>
+          <button type="button" class="snapshot-card" data-nav="english">
+            <div class="snap-icon">🎤</div>
+            <div class="snap-body">
+              <span class="snap-label">Communication Readiness</span>
+              <strong id="homeEngProgress">0/14 practiced</strong>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- How to Follow Roadmap -->
+      <section class="section-block">
+        <div class="section-head">
+          <span class="focus-badge">Step-by-Step Roadmap</span>
+          <h2>How to Follow This Platform</h2>
+          <p>Eliminate guesswork — follow these 4 clear steps to go from beginner to interview-ready:</p>
+        </div>
+        <div class="roadmap-grid">
+          <div class="roadmap-step">
+            <span class="step-num">01</span>
+            <h3>Free Spin &amp; Pick Your Start</h3>
+            <p>Unsure which language to learn first? Click <strong>Free Spin</strong> or choose from <strong>Most Important / Easy</strong> picks like Python, HTML, or JavaScript.</p>
+            <button type="button" class="btn-link" data-nav="languages">Go to 100 Languages →</button>
+          </div>
+          <div class="roadmap-step">
+            <span class="step-num">02</span>
+            <h3>Track Every Item Clearly</h3>
+            <p>Use the same 3 buttons — <strong>Complete</strong>, <strong>Half Complete</strong>, and <strong>Full Complete</strong> — across Languages, Aptitude, and English modules.</p>
+            <button type="button" class="btn-link" id="homeSpinTrigger">Spin the Wheel →</button>
+          </div>
+          <div class="roadmap-step">
+            <span class="step-num">03</span>
+            <h3>Practice Aptitude Daily</h3>
+            <p>Solve company-pattern problems plus unlimited generated drills. Use <strong>Hint</strong>, <strong>Short Trick</strong>, and <strong>Step-by-Step Solutions</strong> whenever stuck.</p>
+            <button type="button" class="btn-link" data-nav="aptitude">Open Aptitude Hub →</button>
+          </div>
+          <div class="roadmap-step">
+            <span class="step-num">04</span>
+            <h3>Plan on Your 2026–2027 Calendar</h3>
+            <p>Schedule your Coding, Aptitude, and English sessions from <strong>December 2026 through December 2027</strong> so you stay consistent every week.</p>
+            <button type="button" class="btn-link" data-open-cal="Coding">Open Study Calendar →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Future Prediction: Languages (2026–2032) -->
+      <section class="section-block">
+        <div class="section-head">
+          <span class="focus-badge">Future Forecast • 2026 – 2032</span>
+          <h2>Most Important Programming Languages for the Future</h2>
+          <p>Driven by AI systems, cloud-native infrastructure, analytics, and GPU computing, these languages are predicted to remain highest in demand over the next 5–7 years. Click any card to inspect code &amp; details.</p>
+        </div>
+        <div id="futureGrid" class="future-grid"></div>
+      </section>
+
+      <!-- Company Aptitude Patterns Spotlight -->
+      <section class="section-block">
+        <div class="section-head">
+          <span class="focus-badge">Aptitude &amp; Reasoning Spotlight</span>
+          <h2>What Types of Questions Top Companies Ask</h2>
+          <p>There are thousands of aptitude questions asked across campus and lateral hiring tests. While our practice bank features original problems inspired by real exam formats, you can also generate <strong>unlimited fresh drills</strong> on the Aptitude page!</p>
+        </div>
+        <div id="companyPatternsGrid" class="pattern-grid"></div>
+      </section>
+
+      <!-- Personality & Communication Spotlight -->
+      <section class="section-block">
+        <div class="section-head">
+          <span class="focus-badge">Career Growth Spotlight</span>
+          <h2>Most Important Personality &amp; Communication Skills</h2>
+          <p>Technical skills open the door — clear communication, structured storytelling, and calm body language win the offer.</p>
+        </div>
+        <div id="personalitySpotlightGrid" class="future-grid"></div>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 2: 100 LANGUAGES ==================== -->
+    <div id="page-languages" class="page-view" hidden>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="hero-badge">Page 2 • Interactive Developer Atlas • 1949 – 2019</span>
+          <h1>100 Programming Languages &amp; Technologies</h1>
+          <p class="hero-sub">
+            Popular, systems, functional, database, scripting, hardware, and historical languages — with instant search, code snippets, future-impact badges, Free Spin wheel, and side-by-side comparison.
+            <span class="hero-note">Note: includes related technologies such as ASP.NET (framework) and WebAssembly (binary format).</span>
+          </p>
+        </div>
+
+        <div class="hero-search-row">
+          <div class="search-wrap" role="search">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M21 21l-4.35-4.35"></path>
+            </svg>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search language, creator, paradigm, or use case..."
+              autocomplete="off"
+              aria-label="Search languages"
+            />
+            <kbd class="search-kbd" title="Press / or Ctrl+K">/</kbd>
+          </div>
+          <button id="randomBtn" class="btn btn-ghost" title="Open a random language">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="16 3 21 3 21 8"></polyline>
+              <line x1="4" y1="20" x2="21" y2="3"></line>
+              <polyline points="21 16 21 21 16 21"></polyline>
+              <line x1="15" y1="15" x2="21" y2="21"></line>
+              <line x1="4" y1="4" x2="9" y2="9"></line>
+            </svg>
+            <span>Random</span>
+          </button>
+        </div>
+
+        <!-- Inline Mini Calendar Strip (Dec 2026 & 2027) -->
+        <div class="mini-cal-widget" data-cal-slot="languages"></div>
+
+        <div class="hero-stats" aria-label="Collection statistics">
+          <div class="stat-card">
+            <span class="stat-value">100</span>
+            <span class="stat-label">Entries</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">9</span>
+            <span class="stat-label">Categories</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">70+</span>
+            <span class="stat-label">Years of History</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="statShowing">100</span>
+            <span class="stat-label">Showing Now</span>
+          </div>
+        </div>
+
+        <!-- Free Spin Focus Banner + Progress Dashboard -->
+        <div class="learning-hub">
+          <div id="focusCard" class="focus-card"></div>
+
+          <div class="progress-panel" aria-label="Overall learning progress">
+            <div class="progress-panel-head">
+              <div>
+                <strong>Your Learning Progress</strong>
+                <span id="progressSummaryText" class="progress-sub">0 of 100 languages started</span>
+              </div>
+              <div class="progress-panel-right">
+                <span id="overallPct" class="overall-pct">0%</span>
+                <button id="resetProgressBtn" class="btn-link" hidden>Reset progress</button>
+              </div>
+            </div>
+            <div class="overall-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="overallBarTrack">
+              <div id="overallBarFill" class="overall-bar-fill" style="width: 0%"></div>
+            </div>
+            <div class="progress-counts">
+              <span class="prog-pill prog-pill-complete"><i class="dot"></i> Complete: <strong id="countComplete">0</strong></span>
+              <span class="prog-pill prog-pill-half"><i class="dot"></i> Half Complete: <strong id="countHalf">0</strong></span>
+              <span class="prog-pill prog-pill-full"><i class="dot"></i> Full Complete: <strong id="countFull">0</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Important / Easy / Medium / Hard Spotlight Guide -->
+        <div class="level-guide" aria-label="Language difficulty and importance guide">
+          <button type="button" class="guide-card guide-important" data-level-pick="important">
+            <div class="guide-head">
+              <span class="guide-title">⭐ Most Important</span>
+              <span class="guide-count" id="guideCountImportant">0</span>
+            </div>
+            <p class="guide-picks">Python, JavaScript, TypeScript, SQL, C, C++, Java, Go, Rust, HTML/CSS</p>
+          </button>
+
+          <button type="button" class="guide-card guide-easy" data-level-pick="easy">
+            <div class="guide-head">
+              <span class="guide-title">🟢 Easy (Beginner Friendly)</span>
+              <span class="guide-count" id="guideCountEasy">0</span>
+            </div>
+            <p class="guide-picks">Python, HTML, CSS, SQL, JavaScript, Scratch, Ruby, Lua</p>
+          </button>
+
+          <button type="button" class="guide-card guide-medium" data-level-pick="medium">
+            <div class="guide-head">
+              <span class="guide-title">🟡 Medium (Intermediate)</span>
+              <span class="guide-count" id="guideCountMedium">0</span>
+            </div>
+            <p class="guide-picks">Java, C#, TypeScript, Go, Swift, Kotlin, Dart, Bash, PHP</p>
+          </button>
+
+          <button type="button" class="guide-card guide-hard" data-level-pick="hard">
+            <div class="guide-head">
+              <span class="guide-title">🔴 Hard (Advanced / Low-level)</span>
+              <span class="guide-count" id="guideCountHard">0</span>
+            </div>
+            <p class="guide-picks">Assembly, C++, Rust, Haskell, Verilog, CUDA C++, Zig, Prolog</p>
+          </button>
+        </div>
+
+        <!-- Mini Category Distribution Bar -->
+        <div class="dist-section">
+          <div class="dist-header">
+            <span>Category distribution (click a segment to filter)</span>
+            <span class="dist-total">20 + 8 × 10 = 100</span>
+          </div>
+          <div id="distBar" class="dist-bar" role="group" aria-label="Category distribution chart"></div>
+        </div>
+      </section>
+
+      <!-- Controls & Filter Bar -->
+      <section class="controls-bar" aria-label="Filter and sort controls">
+        <div id="categoryPills" class="pills-row" role="tablist" aria-label="Filter by category"></div>
+
+        <div class="controls-meta">
+          <div class="meta-left">
+            <span id="resultsCount" class="results-count">Showing 100 of 100</span>
+            <button id="resetFiltersBtn" class="btn-link" hidden>Reset filters</button>
+          </div>
+
+          <div class="meta-right">
+            <label class="select-wrap">
+              <span class="sr-only">Filter by difficulty or importance</span>
+              <select id="levelSelect" aria-label="Filter by difficulty or importance">
+                <option value="all">All Levels</option>
+                <option value="important">⭐ Most Important</option>
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+              </select>
+            </label>
+
+            <label class="select-wrap">
+              <span class="sr-only">Filter by progress</span>
+              <select id="progressSelect" aria-label="Filter by progress">
+                <option value="all">All Progress</option>
+                <option value="none">Not Started</option>
+                <option value="complete">Complete</option>
+                <option value="half">Half Complete</option>
+                <option value="full">Full Complete</option>
+                <option value="started">Any Started</option>
+              </select>
+            </label>
+
+            <label class="select-wrap">
+              <span class="sr-only">Filter by era</span>
+              <select id="eraSelect" aria-label="Filter by era">
+                <option value="all">All Eras</option>
+                <option value="1940-1969">Pioneers (1949–1969)</option>
+                <option value="1970-1989">Foundations (1970–1989)</option>
+                <option value="1990-1999">Web &amp; OOP Boom (1990–1999)</option>
+                <option value="2000-2009">Modern Era (2000–2009)</option>
+                <option value="2010-2025">New Wave (2010–present)</option>
+              </select>
+            </label>
+
+            <label class="select-wrap">
+              <span class="sr-only">Sort languages</span>
+              <select id="sortSelect" aria-label="Sort languages">
+                <option value="id-asc">Order: #1 → #100</option>
+                <option value="name-asc">Name: A → Z</option>
+                <option value="year-asc">Year: Oldest First</option>
+                <option value="year-desc">Year: Newest First</option>
+              </select>
+            </label>
+
+            <div class="view-toggle" role="group" aria-label="View mode">
+              <button data-view="grouped" class="view-btn active" title="Grouped by category">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+              </button>
+              <button data-view="grid" class="view-btn" title="Flat grid view">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="5" height="5" rx="1"></rect>
+                  <rect x="10" y="3" width="5" height="5" rx="1"></rect>
+                  <rect x="17" y="3" width="4" height="5" rx="1"></rect>
+                  <rect x="3" y="10" width="5" height="5" rx="1"></rect>
+                  <rect x="10" y="10" width="5" height="5" rx="1"></rect>
+                  <rect x="17" y="10" width="4" height="5" rx="1"></rect>
+                  <rect x="3" y="17" width="5" height="4" rx="1"></rect>
+                  <rect x="10" y="17" width="5" height="4" rx="1"></rect>
+                  <rect x="17" y="17" width="4" height="4" rx="1"></rect>
+                </svg>
+              </button>
+              <button data-view="table" class="view-btn" title="Compact list view">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="8" y1="6" x2="21" y2="6"></line>
+                  <line x1="8" y1="12" x2="21" y2="12"></line>
+                  <line x1="8" y1="18" x2="21" y2="18"></line>
+                  <circle cx="4" cy="6" r="1"></circle>
+                  <circle cx="4" cy="12" r="1"></circle>
+                  <circle cx="4" cy="18" r="1"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog" aria-live="polite"></section>
+
+      <div id="emptyState" class="empty-state" hidden>
+        <div class="empty-emoji">{ }</div>
+        <h3>No languages match your filters</h3>
+        <p>Try clearing your search term or switching back to all eras and categories.</p>
+        <button id="emptyResetBtn" class="btn btn-primary">Show All 100 Languages</button>
+      </div>
+    </div>
+
+    <!-- ==================== PAGE 3: APTITUDE & REASONING ==================== -->
+    <div id="page-aptitude" class="page-view" hidden>
+      <section class="hero">
+        <span class="hero-badge">Page 3 • Original Company-Pattern Bank + Unlimited Generator</span>
+        <h1>Aptitude &amp; Reasoning Practice Hub</h1>
+        <p class="hero-sub">
+          Original practice problems inspired by TCS, Infosys, Wipro, Cognizant, Accenture, Capgemini, Amazon, and Google hiring exams. Attempt each problem first — if you get stuck, use the <strong>Hint</strong>, <strong>Short Trick</strong>, or <strong>Step-by-Step Solution</strong>, and track progress with <strong>Complete / Half Complete / Full Complete</strong> buttons.
+        </p>
+
+        <!-- Inline Mini Calendar Strip (Dec 2026 & 2027) -->
+        <div class="mini-cal-widget" data-cal-slot="aptitude"></div>
+
+        <div class="apt-stats-bar">
+          <div class="stat-card">
+            <span class="stat-value" id="aptTotal">18</span>
+            <span class="stat-label">Questions</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="aptSolved" style="color:#10b981">0</span>
+            <span class="stat-label">Correctly Solved</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="aptAccuracy">0%</span>
+            <span class="stat-label">Quiz Progress</span>
+          </div>
+          <div class="stat-card" style="justify-content:center;gap:0.45rem">
+            <button type="button" id="genAptBtn" class="btn btn-spin btn-sm">⚡ Generate New Question</button>
+            <button type="button" id="resetAptBtn" class="btn btn-ghost btn-sm">Reset Progress</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Important / Easy / Medium / Hard Filter Buttons for Aptitude -->
+      <div class="level-guide" style="margin-bottom:1.15rem" aria-label="Aptitude difficulty and importance filter">
+        <button type="button" class="guide-card guide-important" data-apt-level="important">
+          <div class="guide-head">
+            <span class="guide-title">⭐ Most Important</span>
+            <span class="guide-count" id="aptCountImportant">0</span>
+          </div>
+          <p class="guide-picks">High-frequency exam topics asked repeatedly across interviews.</p>
+        </button>
+        <button type="button" class="guide-card guide-easy" data-apt-level="easy">
+          <div class="guide-head">
+            <span class="guide-title">🟢 Easy</span>
+            <span class="guide-count" id="aptCountEasy">0</span>
+          </div>
+          <p class="guide-picks">Warm-up questions for building speed and core accuracy.</p>
+        </button>
+        <button type="button" class="guide-card guide-medium" data-apt-level="medium">
+          <div class="guide-head">
+            <span class="guide-title">🟡 Medium</span>
+            <span class="guide-count" id="aptCountMedium">0</span>
+          </div>
+          <p class="guide-picks">Standard campus &amp; lateral placement test difficulty.</p>
+        </button>
+        <button type="button" class="guide-card guide-hard" data-apt-level="hard">
+          <div class="guide-head">
+            <span class="guide-title">🔴 Hard</span>
+            <span class="guide-count" id="aptCountHard">0</span>
+          </div>
+          <p class="guide-picks">Brainteasers, probability, and multi-step product-company problems.</p>
+        </button>
+      </div>
+
+      <div id="aptTopicPills" class="pills-row" style="margin-bottom:1.25rem"></div>
+      <div id="aptQuestionsList" class="apt-list"></div>
+      <div id="aptPagination" class="pagination-bar"></div>
+    </div>
+
+    <!-- ==================== PAGE 4: ENGLISH, PERSONALITY, PPT & INTERVIEW ==================== -->
+    <div id="page-english" class="page-view" hidden>
+      <section class="hero">
+        <span class="hero-badge">Page 4 • Communication • Confidence • Placement Readiness</span>
+        <h1>English, Personality, PPT &amp; Interview Mastery</h1>
+        <p class="hero-sub">
+          Learn how to start speaking English with confidence, develop a strong professional personality, deliver engaging PPT presentations, and master interview body posture. Track every module with <strong>Complete / Half Complete / Full Complete</strong> buttons.
+        </p>
+
+        <!-- Inline Mini Calendar Strip (Dec 2026 & 2027) -->
+        <div class="mini-cal-widget" data-cal-slot="english"></div>
+      </section>
+
+      <!-- 4 Interactive Module Cards with Complete / Half Complete / Full Complete buttons -->
+      <div id="englishModulesGrid" class="eng-grid"></div>
+
+      <!-- Interview Body Posture Visual Cards -->
+      <section class="section-block">
+        <div class="section-head">
+          <span class="focus-badge">Body Language Mastery</span>
+          <h2>Interview Body Posture &amp; Poses (DO vs AVOID)</h2>
+          <p>Your posture communicates confidence before you say a single word. Practice these poses before your next interview:</p>
+        </div>
+        <div id="postureGrid" class="posture-grid"></div>
+      </section>
+
+      <!-- Interactive Practice Checklist -->
+      <section class="section-block">
+        <div class="section-head">
+          <div class="check-head-row">
+            <div>
+              <span class="focus-badge">Daily Tracker • Auto-Saved</span>
+              <h2>Communication &amp; Interview Readiness Checklist</h2>
+            </div>
+            <div class="check-score-box">
+              <strong id="engCheckScore">0/14</strong>
+              <span id="engCheckPct">0% Ready</span>
+            </div>
+          </div>
+          <div class="overall-bar-track" style="margin-top:0.65rem">
+            <div id="engCheckBar" class="overall-bar-fill" style="width:0%"></div>
+          </div>
+        </div>
+        <div id="englishChecklist" class="checklist-grid"></div>
+      </section>
+
+      <!-- Debate, JAM & Group Discussion Topics Hub -->
+      <section id="speakingHubSection" class="section-block">
+        <div class="section-head">
+          <div class="check-head-row">
+            <div>
+              <span class="focus-badge">45 Speaking Topics • Debate • JAM • GD</span>
+              <h2>Debate, JAM (Just A Minute) &amp; Group Discussion Hub</h2>
+              <p style="margin-bottom:0">Practice real campus &amp; corporate speaking rounds with ready-made For/Against angles, 60-second JAM plans, and strong GD opening lines.</p>
+            </div>
+            <button type="button" id="downloadSpeakingPdfBtn" class="btn btn-primary btn-sm">📥 Download Topics PDF</button>
+          </div>
+        </div>
+        <div id="speakingFilterPills" class="pills-row" style="margin:0.9rem 0 1rem"></div>
+        <div id="speakingTopicsGrid" class="notes-grid"></div>
+      </section>
+
+      <!-- Career Notes, Tenses, Cover Letter, Intro, Resume & PDF Download Section -->
+      <section id="careerNotesSection" class="section-block">
+        <div class="section-head">
+          <div class="check-head-row">
+            <div>
+              <span class="focus-badge">Study Notes &amp; Templates • Offline PDF Ready</span>
+              <h2>Tenses, Cover Letter, Introduction, Resume &amp; Company Notes</h2>
+              <p style="margin-bottom:0">Complete ready-to-use English &amp; placement notes you can preview, copy, or download as a clean PDF anytime.</p>
+            </div>
+            <button type="button" id="downloadAllPdfBtn" class="btn btn-primary btn-sm">📥 Download All as PDF</button>
+          </div>
+        </div>
+        <div id="careerNotesGrid" class="notes-grid"></div>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 5: WHITE FRAMED 100-LANGUAGE PROJECTS & FIELDS HANDBOOK ==================== -->
+    <div id="page-projects" class="page-view" hidden>
+      <section class="hero" style="padding-bottom:1rem">
+        <div class="check-head-row">
+          <div>
+            <span class="hero-badge">Handbook • All 100 Languages • Printable White Frame</span>
+            <h1>Projects &amp; Career Fields Guide (All 100 Languages)</h1>
+            <p class="hero-sub">
+              Every single language (#1–#100) cleanly laid out on a crisp white framed document — showing <strong>which real-world fields</strong> use it (Game Dev, Cybersecurity, AI, Cloud, FinTech, Embedded, Web, Hardware) and the <strong>important big projects</strong> you should build.
+            </p>
+          </div>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+            <button type="button" id="downloadProjectsPdfBtn" class="btn btn-primary btn-lg">📥 Download Full PDF</button>
+          </div>
+        </div>
+
+        <div class="hero-search-row" style="max-width:760px">
+          <div class="search-wrap" role="search">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M21 21l-4.35-4.35"></path>
+            </svg>
+            <input id="projSearchInput" type="search" placeholder="Search language, project, or field (e.g., Cybersecurity, Game Dev, AI)..." autocomplete="off" />
+          </div>
+          <select id="projCatSelect" class="fb-select" style="width:auto;min-width:210px" aria-label="Filter projects by category">
+            <option value="all">All 9 Categories (100)</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Crisp White Framed Printable Document Sheet -->
+      <div class="white-sheet-frame" id="projectsWhiteSheet">
+        <div class="sheet-header">
+          <div>
+            <span class="sheet-kicker">JAGRAVEX • OFFICIAL REFERENCE HANDBOOK</span>
+            <h2>100 Programming Languages — Important Projects &amp; Career Fields</h2>
+            <p id="sheetCountText">Showing 100 of 100 languages • Ready for PDF download</p>
+          </div>
+          <div class="sheet-stamp">2026–2027 EDITION</div>
+        </div>
+        <div id="projectsSheetBody" class="sheet-body"></div>
+      </div>
+
+      <!-- Feedback & Support Form (placed ONLY inside the 5th / last section) -->
+      <section id="feedbackSection" class="section-block" style="margin-top:2.5rem">
+    <div class="feedback-card">
+      <div class="feedback-head">
+        <div>
+          <span class="focus-badge">Feedback &amp; Support</span>
+          <h2>Share Your Feedback or Report a Problem</h2>
+          <p>Didn't like something, found a bug, or want more features? Send a message directly to <strong>jagratijha0095@gmail.com</strong>.</p>
+        </div>
+      </div>
+
+      <form id="feedbackForm" class="feedback-form">
+        <div class="feedback-row">
+          <div class="auth-field">
+            <label for="fbName">Your Name</label>
+            <input id="fbName" name="name" type="text" required placeholder="Enter your name" />
+          </div>
+          <div class="auth-field">
+            <label for="fbEmail">Your Gmail / Email <span style="color:var(--text-dim);font-weight:400">(Optional)</span></label>
+            <input id="fbEmail" name="email" type="email" placeholder="Optional — you@gmail.com" />
+          </div>
+        </div>
+
+        <div class="feedback-row">
+          <div class="auth-field">
+            <label for="fbCategory">Feedback Type</label>
+            <select id="fbCategory" name="category" class="fb-select">
+              <option value="Suggestion / Feature Request">Suggestion / Feature Request</option>
+              <option value="Problem / Bug Report">Problem / Bug Report</option>
+              <option value="Missing Content">Missing Content</option>
+              <option value="Didn't Like Something">Didn't Like Something</option>
+              <option value="Appreciation">Appreciation</option>
+            </select>
+          </div>
+          <div class="auth-field">
+            <label>Rate Your Experience</label>
+            <div id="fbStars" class="fb-stars" role="radiogroup" aria-label="Rate 1 to 5 stars">
+              <button type="button" class="fb-star active" data-star="1">★</button>
+              <button type="button" class="fb-star active" data-star="2">★</button>
+              <button type="button" class="fb-star active" data-star="3">★</button>
+              <button type="button" class="fb-star active" data-star="4">★</button>
+              <button type="button" class="fb-star active" data-star="5">★</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-field">
+          <label for="fbMessage">Your Message / What Should Be Improved?</label>
+          <textarea id="fbMessage" name="message" rows="4" required placeholder="Tell us what you liked, what is missing, or any problem you faced..."></textarea>
+        </div>
+
+        <div class="feedback-actions">
+          <button type="submit" id="fbSubmitBtn" class="btn btn-primary">Send Feedback to Mail</button>
+          <button type="button" id="fbMailtoBtn" class="btn btn-ghost">Open Directly in Email App</button>
+          <span id="fbStatus" class="fb-status" role="status"></span>
+        </div>
+
+        <p style="margin:0.35rem 0 0;font-size:0.82rem;color:var(--text-muted);border-top:1px solid var(--border);padding-top:0.65rem">
+          Direct Owner Gmail: <strong style="color:var(--text)">jagratijha0095@gmail.com</strong> — all feedback &amp; problem reports go directly here.
+        </p>
+      </form>
+    </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>© 2026–2027 Jagravex</strong> — All Rights Reserved. Licensed for personal educational use only.
+        <button type="button" id="openTermsBtn" class="btn-link" style="margin-left:8px">Terms &amp; Copyright</button>
+        <button type="button" id="openAdminBtn" class="btn-link" style="margin-left:8px">Owner Dashboard</button>
+        <button type="button" id="footerFeedbackBtn" class="btn-link" style="margin-left:8px">Feedback</button>
+      </p>
+      <p class="footer-hint">Shortcuts: <kbd>/</kbd> Search • <kbd>←</kbd> <kbd>→</kbd> Navigate modal • <kbd>Esc</kbd> Close</p>
+    </div>
+  </footer>
+
+  <!-- Owner / Personal Admin Dashboard Modal -->
+  <div id="adminModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+    <div class="modal-card modal-wide">
+      <button id="closeAdminBtn" class="modal-close" aria-label="Close admin dashboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div id="adminModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Terms & Copyright Modal -->
+  <div id="termsModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="termsTitle">
+    <div class="modal-card">
+      <button id="closeTermsBtn" class="modal-close" aria-label="Close terms modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <span class="focus-badge">Legal Notice &amp; Usage Policy</span>
+      <h2 id="termsTitle" style="margin:0.25rem 0 0.75rem">Terms of Use &amp; Copyright</h2>
+      <p style="color:var(--text-muted);font-size:0.9rem">
+        <strong>© 2026–2027 Jagravex.</strong> This application, its curated layout, original aptitude questions, templates, and interactive tools are provided for lawful personal learning and interview preparation only.
+      </p>
+      <ul class="eng-list" style="margin-top:0.6rem">
+        <li>Unauthorized copying, cloning, resale, or redistribution of this project without owner permission is prohibited.</li>
+        <li>Users may freely study, track progress, print personal PDF study notes, and submit feedback.</li>
+        <li>For permissions, support, or reporting issues, contact <strong>jagratijha0095@gmail.com</strong>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Floating Compare Dock -->
+  <div id="compareDock" class="compare-dock" hidden role="region" aria-label="Language comparison tray">
+    <div class="compare-dock-info">
+      <span class="compare-count" id="compareCount">0/3</span>
+      <div id="compareChips" class="compare-chips"></div>
+    </div>
+    <div class="compare-dock-actions">
+      <button id="clearCompareBtn" class="btn btn-ghost btn-sm">Clear</button>
+      <button id="openCompareBtn" class="btn btn-primary btn-sm">Compare Now</button>
+    </div>
+  </div>
+
+  <!-- Language Detail Modal -->
+  <div id="detailModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button id="closeDetailBtn" class="modal-close" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div id="detailContent"></div>
+      <div class="modal-footer-nav">
+        <button id="prevLangBtn" class="btn btn-ghost btn-sm">← Previous</button>
+        <button id="modalCompareBtn" class="btn btn-outline btn-sm">+ Add to Compare</button>
+        <button id="nextLangBtn" class="btn btn-ghost btn-sm">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Side-by-Side Compare Modal -->
+  <div id="compareModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+    <div class="modal-card modal-wide">
+      <button id="closeCompareBtn" class="modal-close" aria-label="Close compare modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <h2 id="compareTitle" class="compare-heading">Side-by-Side Comparison</h2>
+      <div id="compareGrid" class="compare-table-wrap"></div>
+    </div>
+  </div>
+
+  <!-- Free Spin Wheel Modal -->
+  <div id="spinModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="spinTitle">
+    <div class="modal-card modal-spin">
+      <button id="closeSpinBtn" class="modal-close" aria-label="Close spin modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="spin-header">
+        <span class="focus-badge">Free Spin • Confusion Solver</span>
+        <h2 id="spinTitle">Random Language Picker</h2>
+        <p class="spin-sub">Spin the wheel — whichever language lands first is your next learning mission! Its progress is tracked automatically on your dashboard.</p>
+      </div>
+
+      <div class="spin-stage">
+        <div class="wheel-wrap">
+          <div class="wheel-pointer" aria-hidden="true">▼</div>
+          <canvas id="spinCanvas" width="320" height="320"></canvas>
+        </div>
+
+        <div class="spin-controls">
+          <label class="spin-checkbox">
+            <input type="checkbox" id="spinUnstartedOnly" checked />
+            <span>Only spin unstarted languages</span>
+          </label>
+          <button id="spinActionBtn" class="btn btn-spin btn-lg">Spin the Wheel!</button>
+          <div id="spinResult" class="spin-result" hidden></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Study Calendar Modal (Dec 2026 & Full Year 2027) -->
+  <div id="calModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="calTitle">
+    <div class="modal-card modal-cal">
+      <button id="closeCalBtn" class="modal-close" aria-label="Close calendar modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="cal-head-row">
+        <div>
+          <span class="focus-badge">Study Planner • Dec 2026 – Dec 2027</span>
+          <h2 id="calTitle">Your Study Calendar</h2>
+        </div>
+        <div class="cal-nav-controls">
+          <button type="button" id="calPrevBtn" class="btn btn-ghost btn-sm">◀</button>
+          <strong id="calMonthLabel" class="cal-month-label">December 2026</strong>
+          <button type="button" id="calNextBtn" class="btn btn-ghost btn-sm">▶</button>
+          <button type="button" id="calTodayBtn" class="btn btn-outline btn-sm">Today</button>
+        </div>
+      </div>
+
+      <div class="cal-legend">
+        <span><i class="cal-dot dot-coding"></i> Languages</span>
+        <span><i class="cal-dot dot-aptitude"></i> Aptitude</span>
+        <span><i class="cal-dot dot-english"></i> English &amp; Interview</span>
+      </div>
+
+      <div class="cal-weekdays">
+        <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+      </div>
+      <div id="calDaysGrid" class="cal-days-grid"></div>
+
+      <div id="calDayEditor" class="cal-day-editor">
+        <div class="cal-editor-head">
+          <strong id="calSelectedDateLabel">December 26, 2026</strong>
+          <span class="cal-editor-sub">Log or plan what you'll study on this date</span>
+        </div>
+        <div class="cal-tag-row">
+          <button type="button" class="cal-tag-btn" data-cal-tag="Coding">💻 Languages</button>
+          <button type="button" class="cal-tag-btn" data-cal-tag="Aptitude">🧠 Aptitude</button>
+          <button type="button" class="cal-tag-btn" data-cal-tag="English">🎤 English &amp; Interview</button>
+        </div>
+        <div class="cal-note-row">
+          <input id="calNoteInput" type="text" placeholder="Add a short study goal (e.g., Python loops + 3 aptitude Qs)..." />
+          <button type="button" id="calSaveNoteBtn" class="btn btn-primary btn-sm">Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Profile / Account Modal -->
+  <div id="profileModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+    <div class="modal-card modal-profile">
+      <button id="closeProfileBtn" class="modal-close" aria-label="Close profile modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div id="profileModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Floating Right-Side Aptitude Speed Timer (visible on Aptitude page) -->
+  <aside id="aptTimerWidget" class="apt-timer-widget" hidden aria-label="Aptitude practice timer">
+    <div class="apt-timer-head">
+      <span class="apt-timer-title">⏱ Practice Timer</span>
+      <button type="button" id="timerCollapseBtn" class="apt-timer-min" title="Minimize timer" aria-label="Minimize timer">—</button>
+    </div>
+    <div id="aptTimerBody" class="apt-timer-body">
+      <div class="apt-timer-modes">
+        <button type="button" class="apt-tmode active" data-tmode="stopwatch">Stopwatch</button>
+        <button type="button" class="apt-tmode" data-tmode="countdown">Countdown</button>
+      </div>
+      <div id="aptTimerDisplay" class="apt-timer-display">00:00</div>
+      <div id="aptTimerPresets" class="apt-timer-presets" hidden>
+        <button type="button" data-tsec="60">1m</button>
+        <button type="button" data-tsec="300">5m</button>
+        <button type="button" data-tsec="900">15m</button>
+        <button type="button" data-tsec="1800">30m</button>
+      </div>
+      <div class="apt-timer-actions">
+        <button type="button" id="timerStartBtn" class="btn btn-primary btn-sm">Start</button>
+        <button type="button" id="timerResetBtn" class="btn btn-ghost btn-sm">Reset</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Floating Bottom-Right Next Page Arrow -->
+  <button id="nextPageArrow" class="next-page-fab" type="button" aria-label="Go to next page" title="Next page">
+    <span class="next-page-label" id="nextPageLabel">Next: 100 Languages</span>
+    <span class="next-page-icon" aria-hidden="true">→</span>
+  </button>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js?v=6"></script>
+  <script src="content-data.js?v=6"></script>
+  <script src="banks.js?v=6"></script>
+  <script src="app.js?v=11"></script>
+</body>
+</html>

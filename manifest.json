@@ -1,0 +1,17 @@
+{
+  "name": "Jagravex",
+  "short_name": "Jagravex",
+  "description": "100 Programming Languages, 1,038 Aptitude Questions & Interview Mastery App",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050507",
+  "theme_color": "#a855f7",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%23050507'/%3E%3Crect x='8' y='8' width='112' height='112' rx='22' fill='%238b5cf6' opacity='0.28'/%3E%3Ctext x='64' y='74' font-family='monospace' font-size='36' font-weight='bold' text-anchor='middle' fill='%23f3effa'%3E%7B100%7D%3C/text%3E%3C/svg%3E",
+      "sizes": "128x128",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
