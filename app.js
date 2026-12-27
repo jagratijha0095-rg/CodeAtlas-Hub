@@ -2852,13 +2852,12 @@
       const submitBtn = document.getElementById("fbSubmitBtn");
       const payload = {
         name: document.getElementById("fbName").value.trim(),
-        email: document.getElementById("fbEmail").value.trim() || "Not provided",
+        user_email: document.getElementById("fbEmail").value.trim() || "Not provided",
         category: document.getElementById("fbCategory").value,
         rating: `${fbRating} / 5 Stars`,
         message: document.getElementById("fbMessage").value.trim(),
-        _subject: `[CodeAtlas_Hub] New Feedback Notification from ${document.getElementById("fbName").value.trim()}`,
-        _template: "table",
-        _captcha: "false"
+        access_key: "ff02a57c-8f00-40e4-954e-dd343ca9c86e",
+        subject: `[CodeAtlas_Hub] New Feedback Notification from ${document.getElementById("fbName").value.trim()}`
       };
 
       if (location.protocol === "file:") {
@@ -2873,12 +2872,13 @@
       if (statusEl) statusEl.textContent = "";
 
       try {
-        const res = await fetch(`https://formsubmit.co/ajax/${OWNER_EMAIL}`, {
+        const res = await fetch("https://api.web3forms.com/submit", {
           method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json" },
           body: JSON.stringify(payload)
         });
-        if (!res.ok) throw new Error("Network error");
+        const data = await res.json();
+        if (!data.success) throw new Error("Send failed");
         if (statusEl) statusEl.textContent = "✓ Sending Successfully!";
         feedbackForm.reset();
         fbRating = 5;
